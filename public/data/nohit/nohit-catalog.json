@@ -83,19 +83,6 @@
       "runLink": "https://www.youtube.com/watch?v=4aFB6x7XQ_M"
     },
     {
-      "id": "hollow-knight-no-hit-no-damage-colosseum-of-fools",
-      "game": "Hollow Knight",
-      "category": "No Hit No Damage Colosseum of Fools",
-      "status": "Paused",
-      "attempts": 2,
-      "hitPB": 10,
-      "sectionCount": 1,
-      "distancePB": 0.0,
-      "distancePBSectionIndex": 0,
-      "distancePBSectionName": "hollow-knight",
-      "distancePBSplitName": "Trial of the Warrior"
-    },
-    {
       "id": "hollow-knight-no-hit-no-damage-ghostbusters",
       "game": "Hollow Knight",
       "category": "No Hit No Damage Ghostbusters",
