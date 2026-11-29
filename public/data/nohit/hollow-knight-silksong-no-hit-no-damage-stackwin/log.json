@@ -173,6 +173,42 @@
       "distanceSectionName": "hollow-knight-silksong",
       "distanceSplitName": "Last Judge",
       "clipLink": "https://www.twitch.tv/kyleanderror13/clip/QuaintHomelyWoodpeckerHeyGuys-ZH7um04aSK_HPyPm"
+    },
+    {
+      "attempt": 15,
+      "date": "2026-11-29T06:42:24.3588861+08:00",
+      "hits": 1,
+      "progress": 0,
+      "resetSplitName": "Moss Mother",
+      "pb": false,
+      "distance": false,
+      "distanceSectionIndex": 0,
+      "distanceSectionName": "hollow-knight-silksong",
+      "distanceSplitName": "Moss Mother"
+    },
+    {
+      "attempt": 16,
+      "date": "2026-11-29T06:44:25.0887628+08:00",
+      "hits": 1,
+      "progress": 0,
+      "resetSplitName": "Moss Mother",
+      "pb": false,
+      "distance": false,
+      "distanceSectionIndex": 0,
+      "distanceSectionName": "hollow-knight-silksong",
+      "distanceSplitName": "Moss Mother"
+    },
+    {
+      "attempt": 17,
+      "date": "2026-11-29T08:57:38.8591969+08:00",
+      "hits": 3,
+      "progress": 0.5,
+      "pb": false,
+      "distance": false,
+      "distanceSectionIndex": 0,
+      "distanceSectionName": "hollow-knight-silksong",
+      "distanceSplitName": "Last Judge",
+      "clipLink": "https://www.twitch.tv/kyleanderror13/clip/SoftRelentlessHorseMrDestructoid-GpzDh8Ar3KEm1J4g"
     }
   ]
 }
