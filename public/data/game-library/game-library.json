@@ -351,6 +351,11 @@
       "completed": "not-started"
     },
     {
+      "title": "Artisan of Glimmith, The",
+      "platform": "Steam",
+      "completed": "in-progress"
+    },
+    {
       "title": "As Far As The Eye",
       "platform": "Steam",
       "completed": "not-started"
@@ -573,7 +578,7 @@
     {
       "title": "Big Walk",
       "platform": "Steam",
-      "completed": "not-started"
+      "completed": "completed-100"
     },
     {
       "title": "Binding of Isaac, The",
@@ -1701,6 +1706,11 @@
       "completed": "completed-any"
     },
     {
+      "title": "ELDEN RING NIGHTREIGN",
+      "platform": "Steam",
+      "completed": "in-progress"
+    },
+    {
       "title": "Elden Scrolls V, The: Skyrim Special Edition",
       "platform": "Steam",
       "completed": "completed-any"
@@ -2092,6 +2102,11 @@
     },
     {
       "title": "Full Throttle Remastered",
+      "platform": "Steam",
+      "completed": "not-started"
+    },
+    {
+      "title": "Funeral for the Sun",
       "platform": "Steam",
       "completed": "not-started"
     },
@@ -4438,7 +4453,7 @@
     {
       "title": "Resident Evil 7 Biohazard",
       "platform": "Steam",
-      "completed": "not-started"
+      "completed": "in-progress"
     },
     {
       "title": "RESIDENT EVIL RESISTANCE",
@@ -6202,6 +6217,11 @@
     },
     {
       "title": "Wizard of Legend",
+      "platform": "Steam",
+      "completed": "not-started"
+    },
+    {
+      "title": "Wizard's Assistants, The",
       "platform": "Steam",
       "completed": "not-started"
     },
