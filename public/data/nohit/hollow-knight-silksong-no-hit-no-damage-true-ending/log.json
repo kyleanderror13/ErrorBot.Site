@@ -1,0 +1,15 @@
+{
+  "runs": [
+    {
+      "attempt": 1,
+      "date": "2026-12-06T05:58:01.5259702+08:00",
+      "hits": 97,
+      "progress": 0.04918033,
+      "pb": true,
+      "distance": true,
+      "distanceSectionIndex": 0,
+      "distanceSectionName": "hollow-knight-silksong",
+      "distanceSplitName": "Swift Step"
+    }
+  ]
+}

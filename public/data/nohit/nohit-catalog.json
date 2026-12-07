@@ -172,6 +172,19 @@
       "distancePBClipLink": "https://www.twitch.tv/kyleanderror13/clip/PerfectFurtivePorcupineTBTacoLeft-c2BBX-PtcTZmhuBF"
     },
     {
+      "id": "hollow-knight-silksong-no-hit-no-damage-true-ending",
+      "game": "Hollow Knight: Silksong",
+      "category": "No Hit No Damage True Ending",
+      "status": "Active",
+      "attempts": 1,
+      "hitPB": 97,
+      "sectionCount": 1,
+      "distancePB": 0.04918033,
+      "distancePBSectionIndex": 0,
+      "distancePBSectionName": "hollow-knight-silksong",
+      "distancePBSplitName": "Swift Step"
+    },
+    {
       "id": "hollow-knight-silksong-no-hit-no-damage-twisted-child",
       "game": "Hollow Knight: Silksong",
       "category": "No Hit No Damage Twisted Child",
