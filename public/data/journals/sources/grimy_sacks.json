@@ -1,0 +1,269 @@
+[
+  {
+    "name": "Hollow Knight Hunter's Journal",
+    "entries": [
+      {
+        "name": "Vengefly King",
+        "count": 1
+      },
+      {
+        "name": "Aspid Hunter",
+        "count": 1
+      },
+      {
+        "name": "Aspid Hatchling",
+        "count": 1
+      },
+      {
+        "name": "Wandering Husk",
+        "count": 1
+      },
+      {
+        "name": "Mantis Lords",
+        "count": 1
+      },
+      {
+        "name": "Lance Sentry",
+        "count": 1
+      },
+      {
+        "name": "Gorgeous Husk",
+        "count": 1
+      },
+      {
+        "name": "Infected Balloon",
+        "count": 1
+      },
+      {
+        "name": "Primal Aspid",
+        "count": 1
+      },
+      {
+        "name": "Hopper",
+        "count": 1
+      },
+      {
+        "name": "Husk Hive",
+        "count": 1
+      },
+      {
+        "name": "Elder Hu",
+        "count": 1
+      },
+      {
+        "name": "Paintmaster Sheo",
+        "count": 1
+      },
+      {
+        "name": "Hornet",
+        "count": 1
+      },
+      {
+        "name": "Radiance",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "Hollow Knight: Silksong Hunter's Journal",
+    "entries": [
+      {
+        "name": "Moss Mother",
+        "count": 1
+      },
+      {
+        "name": "Skull Tyrant",
+        "count": 1
+      },
+      {
+        "name": "Hardbone Hopper",
+        "count": 1
+      },
+      {
+        "name": "Pilgrim Hiker",
+        "count": 1
+      },
+      {
+        "name": "Moorwing",
+        "count": 1
+      },
+      {
+        "name": "Crawfather",
+        "count": 1
+      },
+      {
+        "name": "Mothleaf Lagnia",
+        "count": 1
+      },
+      {
+        "name": "Groal the Great",
+        "count": 1
+      },
+      {
+        "name": "Gahlia",
+        "count": 1
+      },
+      {
+        "name": "Driznit",
+        "count": 1
+      },
+      {
+        "name": "Corrcrust Karaka",
+        "count": 1
+      },
+      {
+        "name": "Watcher at the Edge",
+        "count": 1
+      },
+      {
+        "name": "Drapemite",
+        "count": 1
+      },
+      {
+        "name": "Giant Drapemite",
+        "count": 1
+      },
+      {
+        "name": "Underworker",
+        "count": 1
+      },
+      {
+        "name": "Choir Bellbearer",
+        "count": 1
+      },
+      {
+        "name": "Reed",
+        "count": 1
+      },
+      {
+        "name": "Dreg Husk",
+        "count": 1
+      },
+      {
+        "name": "Surgeon",
+        "count": 1
+      },
+      {
+        "name": "Cogwork Cleanser",
+        "count": 1
+      },
+      {
+        "name": "Cogwork Defender",
+        "count": 1
+      },
+      {
+        "name": "Cogwork Clapper",
+        "count": 1
+      },
+      {
+        "name": "Cogwork Dancers",
+        "count": 1
+      },
+      {
+        "name": "Tormented Trobbio",
+        "count": 1
+      },
+      {
+        "name": "Penitent",
+        "count": 1
+      },
+      {
+        "name": "Guardfly",
+        "count": 1
+      },
+      {
+        "name": "Palestag",
+        "count": 1
+      },
+      {
+        "name": "Imoba",
+        "count": 1
+      },
+      {
+        "name": "Bell Eater",
+        "count": 1
+      },
+      {
+        "name": "Garmond & Zaza",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "Hollow Knight Charms",
+    "entries": [
+      {
+        "name": "Thorns of Agony",
+        "count": 1
+      },
+      {
+        "name": "Spore Shroom",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "Hollow Knight: Silksong Crests",
+    "entries": [
+      {
+        "name": "Architect Crest",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "Hollow Knight: Silksong Tools",
+    "entries": [
+      {
+        "name": "Pollip Pouch",
+        "count": 1
+      },
+      {
+        "name": "Magnetite Dice",
+        "count": 1
+      },
+      {
+        "name": "Scuttlebrace",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "Hollow Knight Characters",
+    "entries": [
+      {
+        "name": "Nailsmith",
+        "count": 1
+      },
+      {
+        "name": "Marissa",
+        "count": 1
+      },
+      {
+        "name": "White Lady",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "Hollow Knight: Silksong Characters",
+    "entries": [
+      {
+        "name": "Kratt",
+        "count": 1
+      },
+      {
+        "name": "Sherma",
+        "count": 1
+      },
+      {
+        "name": "Steel Seer Zi",
+        "count": 1
+      },
+      {
+        "name": "Pondcatcher Reed",
+        "count": 1
+      }
+    ]
+  }
+]

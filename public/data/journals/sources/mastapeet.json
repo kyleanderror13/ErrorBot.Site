@@ -1,0 +1,24 @@
+[
+  {
+    "name": "Hollow Knight Hunter's Journal",
+    "entries": [
+      {
+        "name": "Violent Husk",
+        "count": 1
+      },
+      {
+        "name": "Sharp Baldur",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "Hollow Knight: Silksong Hunter's Journal",
+    "entries": [
+      {
+        "name": "Mnemonid",
+        "count": 1
+      }
+    ]
+  }
+]

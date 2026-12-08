@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Hollow Knight Hunter's Journal",
+    "entries": [
+      {
+        "name": "Great Nailsage Sly",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "Hollow Knight: Silksong Hunter's Journal",
+    "entries": [
+      {
+        "name": "Lavalug",
+        "count": 1
+      },
+      {
+        "name": "Memoria",
+        "count": 1
+      },
+      {
+        "name": "Penitent",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "Hollow Knight: Silksong Tools",
+    "entries": [
+      {
+        "name": "Compass",
+        "count": 1
+      }
+    ]
+  }
+]

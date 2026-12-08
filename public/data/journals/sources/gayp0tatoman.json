@@ -1,0 +1,79 @@
+[
+  {
+    "name": "Hollow Knight Hunter's Journal",
+    "entries": [
+      {
+        "name": "Volatile Mosskin",
+        "count": 1
+      },
+      {
+        "name": "Fungoon",
+        "count": 1
+      },
+      {
+        "name": "Fungified Husk",
+        "count": 1
+      },
+      {
+        "name": "Folly",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "Hollow Knight: Silksong Hunter's Journal",
+    "entries": [
+      {
+        "name": "Flapping Fertid",
+        "count": 1
+      },
+      {
+        "name": "Corrcrust Karaka",
+        "count": 1
+      },
+      {
+        "name": "Freshfly",
+        "count": 1
+      },
+      {
+        "name": "Wardenfly",
+        "count": 1
+      },
+      {
+        "name": "Phantom",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "Hollow Knight Characters",
+    "entries": [
+      {
+        "name": "Blue Child Joni",
+        "count": 1
+      },
+      {
+        "name": "Lurien the Watcher",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "Hollow Knight: Silksong Characters",
+    "entries": [
+      {
+        "name": "Lumble the Lucky",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "Ryan Gosling Roles",
+    "entries": [
+      {
+        "name": "Dan Dunne",
+        "count": 1
+      }
+    ]
+  }
+]

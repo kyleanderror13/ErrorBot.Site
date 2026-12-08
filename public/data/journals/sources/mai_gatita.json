@@ -1,0 +1,146 @@
+[
+  {
+    "name": "Hollow Knight Hunter's Journal",
+    "entries": [
+      {
+        "name": "Leaping Husk",
+        "count": 1
+      },
+      {
+        "name": "Husk Bully",
+        "count": 1
+      },
+      {
+        "name": "Winged Sentry",
+        "count": 1
+      },
+      {
+        "name": "Husk Miner",
+        "count": 1
+      },
+      {
+        "name": "Mawlurk",
+        "count": 1
+      },
+      {
+        "name": "Grub Mimic",
+        "count": 1
+      },
+      {
+        "name": "Winged Zoteling",
+        "count": 1
+      },
+      {
+        "name": "No Eyes",
+        "count": 1
+      },
+      {
+        "name": "Kingsmould",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "Hollow Knight: Silksong Hunter's Journal",
+    "entries": [
+      {
+        "name": "Flintflame Flyer",
+        "count": 1
+      },
+      {
+        "name": "Miremite",
+        "count": 1
+      },
+      {
+        "name": "Second Sentinel",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "Hollow Knight Charms",
+    "entries": [
+      {
+        "name": "Defender's Crest",
+        "count": 1
+      },
+      {
+        "name": "Kingsoul",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "Hollow Knight: Silksong Tools",
+    "entries": [
+      {
+        "name": "Snare Setter",
+        "count": 1
+      },
+      {
+        "name": "Claw Mirrors",
+        "count": 1
+      },
+      {
+        "name": "Pin Badge",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "Hollow Knight Characters",
+    "entries": [
+      {
+        "name": "Cloth",
+        "count": 1
+      },
+      {
+        "name": "Mask Maker",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "Hollow Knight: Silksong Characters",
+    "entries": [
+      {
+        "name": "Alchemist Zylotol",
+        "count": 1
+      },
+      {
+        "name": "Huntress",
+        "count": 1
+      },
+      {
+        "name": "Loyal Mergwin",
+        "count": 1
+      },
+      {
+        "name": "Mask Maker",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "Hollow Knight: Silksong Skills and Abilities",
+    "entries": [
+      {
+        "name": "Pale Nails",
+        "count": 1
+      },
+      {
+        "name": "Clawline",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "Hollow Knight Spells and Abilities",
+    "entries": [
+      {
+        "name": "Shade Soul",
+        "count": 1
+      }
+    ]
+  }
+]

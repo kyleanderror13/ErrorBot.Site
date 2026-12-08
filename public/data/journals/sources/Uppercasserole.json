@@ -1,0 +1,45 @@
+[
+  {
+    "name": "Hollow Knight Hunter's Journal",
+    "entries": [
+      {
+        "name": "Crawlid",
+        "count": 1
+      },
+      {
+        "name": "Ooma",
+        "count": 1
+      },
+      {
+        "name": "Crystal Guardian",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "Hollow Knight: Silksong Hunter's Journal",
+    "entries": [
+      {
+        "name": "Craw Juror",
+        "count": 1
+      },
+      {
+        "name": "Pendragor",
+        "count": 1
+      },
+      {
+        "name": "Lost Lace",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "Hollow Knight Spells and Abilities",
+    "entries": [
+      {
+        "name": "Desolate Dive",
+        "count": 1
+      }
+    ]
+  }
+]
