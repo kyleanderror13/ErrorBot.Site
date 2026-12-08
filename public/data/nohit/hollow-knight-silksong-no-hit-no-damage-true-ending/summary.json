@@ -532,7 +532,7 @@
       "sectionName": "hollow-knight-silksong",
       "name": "Bone Bottom Wishes",
       "resets": 0,
-      "successRate": NaN,
+      "successRate": 0,
       "recentSuccessRate": 0,
       "averageHits": 0,
       "totalHits": 0,
@@ -742,30 +742,6 @@
       "totalHits": 1,
       "successAttempts": 1,
       "totalAttempts": 2,
-      "disabled": true
-    },
-    {
-      "sectionName": "hollow-knight-silksong",
-      "name": "To Crust King Khann",
-      "resets": 0,
-      "successRate": NaN,
-      "recentSuccessRate": 0,
-      "averageHits": 0,
-      "totalHits": 0,
-      "successAttempts": 0,
-      "totalAttempts": 0,
-      "disabled": true
-    },
-    {
-      "sectionName": "hollow-knight-silksong",
-      "name": "Crust King Khann",
-      "resets": 0,
-      "successRate": NaN,
-      "recentSuccessRate": 0,
-      "averageHits": 0,
-      "totalHits": 0,
-      "successAttempts": 0,
-      "totalAttempts": 0,
       "disabled": true
     }
   ]
