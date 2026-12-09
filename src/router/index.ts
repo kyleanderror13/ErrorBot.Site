@@ -31,6 +31,12 @@ const routes: RouteRecordRaw[] = [
     meta: { title: 'Streaks', icon: 'pi-gauge' }
   },
   {
+    path: '/journals',
+    name: 'Journals',
+    component: () => import('@/journals/JournalPage.vue'),
+    meta: { title: 'Journals', icon: 'pi-list-check' }
+  },
+  {
     path: '/game-library',
     name: 'GameLibrary',
     component: () => import('@/game-library/GameLibraryPage.vue'),
