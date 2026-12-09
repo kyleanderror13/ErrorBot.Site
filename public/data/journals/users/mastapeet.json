@@ -1,24 +1,26 @@
-[
-  {
-    "source": "hollow-knight-journal",
-    "entries": [
-      {
-        "name": "Violent Husk",
-        "count": 1
-      },
-      {
-        "name": "Sharp Baldur",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "source": "hollow-knight-silksong-journal",
-    "entries": [
-      {
-        "name": "Mnemonid",
-        "count": 1
-      }
-    ]
-  }
-]
+{
+  "sources": [
+    {
+      "source": "hollow-knight-journal",
+      "entries": [
+        {
+          "name": "Violent Husk",
+          "count": 1
+        },
+        {
+          "name": "Sharp Baldur",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source": "hollow-knight-silksong-journal",
+      "entries": [
+        {
+          "name": "Mnemonid",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,11 +1,13 @@
-[
-  {
-    "source": "hollow-knight-silksong-journal",
-    "entries": [
-      {
-        "name": "Puny Penitent",
-        "count": 1
-      }
-    ]
-  }
-]
+{
+  "sources": [
+    {
+      "source": "hollow-knight-silksong-journal",
+      "entries": [
+        {
+          "name": "Puny Penitent",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,37 +1,39 @@
-[
-  {
-    "source": "hollow-knight-journal",
-    "entries": [
-      {
-        "name": "Great Nailsage Sly",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "source": "hollow-knight-silksong-journal",
-    "entries": [
-      {
-        "name": "Lavalug",
-        "count": 1
-      },
-      {
-        "name": "Memoria",
-        "count": 1
-      },
-      {
-        "name": "Penitent",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "source": "hollow-knight-silksong-tools",
-    "entries": [
-      {
-        "name": "Compass",
-        "count": 1
-      }
-    ]
-  }
-]
+{
+  "sources": [
+    {
+      "source": "hollow-knight-journal",
+      "entries": [
+        {
+          "name": "Great Nailsage Sly",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source": "hollow-knight-silksong-journal",
+      "entries": [
+        {
+          "name": "Lavalug",
+          "count": 1
+        },
+        {
+          "name": "Memoria",
+          "count": 1
+        },
+        {
+          "name": "Penitent",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source": "hollow-knight-silksong-tools",
+      "entries": [
+        {
+          "name": "Compass",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

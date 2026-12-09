@@ -1,24 +1,26 @@
-[
-  {
-    "source": "hollow-knight-silksong-journal",
-    "entries": [
-      {
-        "name": "Great Conchfly",
-        "count": 1
-      },
-      {
-        "name": "Choir Hornhead",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "source": "hollow-knight-charms",
-    "entries": [
-      {
-        "name": "Dashmaster",
-        "count": 1
-      }
-    ]
-  }
-]
+{
+  "sources": [
+    {
+      "source": "hollow-knight-charms",
+      "entries": [
+        {
+          "name": "Dashmaster",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source": "hollow-knight-silksong-journal",
+      "entries": [
+        {
+          "name": "Great Conchfly",
+          "count": 1
+        },
+        {
+          "name": "Choir Hornhead",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

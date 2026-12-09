@@ -1,20 +1,22 @@
-[
-  {
-    "source": "hollow-knight-silksong-journal",
-    "entries": [
-      {
-        "name": "Beastfly",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "source": "hollow-knight-silksong-abilities",
-    "entries": [
-      {
-        "name": "Thread Storm",
-        "count": 1
-      }
-    ]
-  }
-]
+{
+  "sources": [
+    {
+      "source": "hollow-knight-silksong-journal",
+      "entries": [
+        {
+          "name": "Beastfly",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source": "hollow-knight-silksong-abilities",
+      "entries": [
+        {
+          "name": "Thread Storm",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

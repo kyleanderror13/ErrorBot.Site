@@ -1,443 +1,445 @@
-[
-  {
-    "source": "hollow-knight-journal",
-    "entries": [
-      {
-        "name": "Vengefly King",
-        "count": 1
-      },
-      {
-        "name": "Mosscreep",
-        "count": 1
-      },
-      {
-        "name": "Mossy Vagabond",
-        "count": 1
-      },
-      {
-        "name": "Aluba",
-        "count": 1
-      },
-      {
-        "name": "Charged Lumafly",
-        "count": 1
-      },
-      {
-        "name": "Shrumeling",
-        "count": 1
-      },
-      {
-        "name": "Winged Sentry",
-        "count": 1
-      },
-      {
-        "name": "Pilflip",
-        "count": 1
-      },
-      {
-        "name": "Furious Vengefly",
-        "count": 1
-      },
-      {
-        "name": "Volatile Gruzzer",
-        "count": 1
-      },
-      {
-        "name": "Nosk",
-        "count": 1
-      },
-      {
-        "name": "Broken Vessel",
-        "count": 1
-      },
-      {
-        "name": "Primal Aspid",
-        "count": 1
-      },
-      {
-        "name": "Hiveling",
-        "count": 1
-      },
-      {
-        "name": "Loodle",
-        "count": 1
-      },
-      {
-        "name": "Oblobbles",
-        "count": 1
-      },
-      {
-        "name": "Winged Fool",
-        "count": 1
-      },
-      {
-        "name": "God Tamer",
-        "count": 1
-      },
-      {
-        "name": "Volatile Zoteling",
-        "count": 1
-      },
-      {
-        "name": "Marmu",
-        "count": 1
-      },
-      {
-        "name": "Wingmould",
-        "count": 1
-      },
-      {
-        "name": "Void Tendrils",
-        "count": 1
-      },
-      {
-        "name": "Void Idol",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "source": "hollow-knight-silksong-journal",
-    "entries": [
-      {
-        "name": "Moss Mother",
-        "count": 1
-      },
-      {
-        "name": "Skull Brute",
-        "count": 1
-      },
-      {
-        "name": "Caranid",
-        "count": 1
-      },
-      {
-        "name": "Grom",
-        "count": 1
-      },
-      {
-        "name": "Pilgrim Hornfly",
-        "count": 1
-      },
-      {
-        "name": "Pilgrim Bellbearer",
-        "count": 1
-      },
-      {
-        "name": "Winged Pilgrim",
-        "count": 1
-      },
-      {
-        "name": "Winged Pilgrim Bellbearer",
-        "count": 1
-      },
-      {
-        "name": "Lavalarga",
-        "count": 1
-      },
-      {
-        "name": "Flintstone Flyer",
-        "count": 1
-      },
-      {
-        "name": "Craggler",
-        "count": 1
-      },
-      {
-        "name": "Fertid",
-        "count": 1
-      },
-      {
-        "name": "Gurr the Outcast",
-        "count": 1
-      },
-      {
-        "name": "Skarrsinger Karmelita",
-        "count": 1
-      },
-      {
-        "name": "Thread Raker",
-        "count": 1
-      },
-      {
-        "name": "Burning Bug",
-        "count": 1
-      },
-      {
-        "name": "Craw Juror",
-        "count": 1
-      },
-      {
-        "name": "Crawfather",
-        "count": 1
-      },
-      {
-        "name": "Shellwood Gnat",
-        "count": 1
-      },
-      {
-        "name": "Wood Wasp",
-        "count": 1
-      },
-      {
-        "name": "Furm",
-        "count": 1
-      },
-      {
-        "name": "Winged Furm",
-        "count": 1
-      },
-      {
-        "name": "Pharlid",
-        "count": 1
-      },
-      {
-        "name": "Pharlid Diver",
-        "count": 1
-      },
-      {
-        "name": "Pokenabbin",
-        "count": 1
-      },
-      {
-        "name": "Great Conchfly",
-        "count": 1
-      },
-      {
-        "name": "Crustcrag",
-        "count": 1
-      },
-      {
-        "name": "Yumama",
-        "count": 1
-      },
-      {
-        "name": "Karaka",
-        "count": 1
-      },
-      {
-        "name": "Voltvyrm",
-        "count": 1
-      },
-      {
-        "name": "Underworker",
-        "count": 1
-      },
-      {
-        "name": "Underloft",
-        "count": 1
-      },
-      {
-        "name": "Choir Flyer",
-        "count": 1
-      },
-      {
-        "name": "Choir Clapper",
-        "count": 1
-      },
-      {
-        "name": "Clawmaiden",
-        "count": 1
-      },
-      {
-        "name": "The Unravelled",
-        "count": 1
-      },
-      {
-        "name": "Cogwork Crawler",
-        "count": 1
-      },
-      {
-        "name": "Tormented Trobbio",
-        "count": 1
-      },
-      {
-        "name": "Shadow Charger",
-        "count": 1
-      },
-      {
-        "name": "Void Mass",
-        "count": 1
-      },
-      {
-        "name": "Garpid",
-        "count": 1
-      },
-      {
-        "name": "Grand Mother Silk",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "source": "hollow-knight-charms",
-    "entries": [
-      {
-        "name": "Fragile Heart",
-        "count": 1
-      },
-      {
-        "name": "Steady Body",
-        "count": 1
-      },
-      {
-        "name": "Mark of Pride",
-        "count": 1
-      },
-      {
-        "name": "Fury of the Fallen",
-        "count": 1
-      },
-      {
-        "name": "Baldur Shell",
-        "count": 1
-      },
-      {
-        "name": "Glowing Womb",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "source": "hollow-knight-silksong-crests",
-    "entries": [
-      {
-        "name": "Wanderer Crest",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "source": "hollow-knight-silksong-tools",
-    "entries": [
-      {
-        "name": "Straight Pin",
-        "count": 1
-      },
-      {
-        "name": "Pimpillo",
-        "count": 1
-      },
-      {
-        "name": "Voltvessels",
-        "count": 1
-      },
-      {
-        "name": "Flintslate",
-        "count": 1
-      },
-      {
-        "name": "Plasmium Phial",
-        "count": 1
-      },
-      {
-        "name": "Magma Bell",
-        "count": 1
-      },
-      {
-        "name": "Warding Bell",
-        "count": 1
-      },
-      {
-        "name": "Memory Crystal",
-        "count": 1
-      },
-      {
-        "name": "Snitch Pick",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "source": "hollow-knight-characters",
-    "entries": [
-      {
-        "name": "Confessor Jiji",
-        "count": 1
-      },
-      {
-        "name": "The Hunter",
-        "count": 1
-      },
-      {
-        "name": "Eternal Emilitia",
-        "count": 2
-      },
-      {
-        "name": "Moss Prophet",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "source": "hollow-knight-silksong-characters",
-    "entries": [
-      {
-        "name": "Forge Daughter",
-        "count": 1
-      },
-      {
-        "name": "Grindle",
-        "count": 1
-      },
-      {
-        "name": "Relic Seeker Scrounge",
-        "count": 1
-      },
-      {
-        "name": "Flick the Fixer",
-        "count": 1
-      },
-      {
-        "name": "Beastlings",
-        "count": 1
-      },
-      {
-        "name": "Broodling",
-        "count": 1
-      },
-      {
-        "name": "Fayforn",
-        "count": 1
-      },
-      {
-        "name": "Weary Pilgrim",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "source": "hollow-knight-silksong-abilities",
-    "entries": [
-      {
-        "name": "Silkspear",
-        "count": 1
-      },
-      {
-        "name": "Sharpdart",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "source": "hollow-knight-abilities",
-    "entries": [
-      {
-        "name": "Descending Dark",
-        "count": 1
-      },
-      {
-        "name": "Monarch Wings",
-        "count": 1
-      },
-      {
-        "name": "Dreamgate",
-        "count": 1
-      },
-      {
-        "name": "World Sense",
-        "count": 1
-      }
-    ]
-  }
-]
+{
+  "sources": [
+    {
+      "source": "hollow-knight-journal",
+      "entries": [
+        {
+          "name": "Vengefly King",
+          "count": 1
+        },
+        {
+          "name": "Mosscreep",
+          "count": 1
+        },
+        {
+          "name": "Mossy Vagabond",
+          "count": 1
+        },
+        {
+          "name": "Aluba",
+          "count": 1
+        },
+        {
+          "name": "Charged Lumafly",
+          "count": 1
+        },
+        {
+          "name": "Shrumeling",
+          "count": 1
+        },
+        {
+          "name": "Winged Sentry",
+          "count": 1
+        },
+        {
+          "name": "Pilflip",
+          "count": 1
+        },
+        {
+          "name": "Furious Vengefly",
+          "count": 1
+        },
+        {
+          "name": "Volatile Gruzzer",
+          "count": 1
+        },
+        {
+          "name": "Nosk",
+          "count": 1
+        },
+        {
+          "name": "Broken Vessel",
+          "count": 1
+        },
+        {
+          "name": "Primal Aspid",
+          "count": 1
+        },
+        {
+          "name": "Hiveling",
+          "count": 1
+        },
+        {
+          "name": "Loodle",
+          "count": 1
+        },
+        {
+          "name": "Oblobbles",
+          "count": 1
+        },
+        {
+          "name": "Winged Fool",
+          "count": 1
+        },
+        {
+          "name": "God Tamer",
+          "count": 1
+        },
+        {
+          "name": "Volatile Zoteling",
+          "count": 1
+        },
+        {
+          "name": "Marmu",
+          "count": 1
+        },
+        {
+          "name": "Wingmould",
+          "count": 1
+        },
+        {
+          "name": "Void Tendrils",
+          "count": 1
+        },
+        {
+          "name": "Void Idol",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source": "hollow-knight-abilities",
+      "entries": [
+        {
+          "name": "Descending Dark",
+          "count": 1
+        },
+        {
+          "name": "Monarch Wings",
+          "count": 1
+        },
+        {
+          "name": "Dreamgate",
+          "count": 1
+        },
+        {
+          "name": "World Sense",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source": "hollow-knight-characters",
+      "entries": [
+        {
+          "name": "Confessor Jiji",
+          "count": 1
+        },
+        {
+          "name": "The Hunter",
+          "count": 1
+        },
+        {
+          "name": "Eternal Emilitia",
+          "count": 2
+        },
+        {
+          "name": "Moss Prophet",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source": "hollow-knight-charms",
+      "entries": [
+        {
+          "name": "Fragile Heart",
+          "count": 1
+        },
+        {
+          "name": "Steady Body",
+          "count": 1
+        },
+        {
+          "name": "Mark of Pride",
+          "count": 1
+        },
+        {
+          "name": "Fury of the Fallen",
+          "count": 1
+        },
+        {
+          "name": "Baldur Shell",
+          "count": 1
+        },
+        {
+          "name": "Glowing Womb",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source": "hollow-knight-silksong-journal",
+      "entries": [
+        {
+          "name": "Moss Mother",
+          "count": 1
+        },
+        {
+          "name": "Skull Brute",
+          "count": 1
+        },
+        {
+          "name": "Caranid",
+          "count": 1
+        },
+        {
+          "name": "Grom",
+          "count": 1
+        },
+        {
+          "name": "Pilgrim Hornfly",
+          "count": 1
+        },
+        {
+          "name": "Pilgrim Bellbearer",
+          "count": 1
+        },
+        {
+          "name": "Winged Pilgrim",
+          "count": 1
+        },
+        {
+          "name": "Winged Pilgrim Bellbearer",
+          "count": 1
+        },
+        {
+          "name": "Lavalarga",
+          "count": 1
+        },
+        {
+          "name": "Flintstone Flyer",
+          "count": 1
+        },
+        {
+          "name": "Craggler",
+          "count": 1
+        },
+        {
+          "name": "Fertid",
+          "count": 1
+        },
+        {
+          "name": "Gurr the Outcast",
+          "count": 1
+        },
+        {
+          "name": "Skarrsinger Karmelita",
+          "count": 1
+        },
+        {
+          "name": "Thread Raker",
+          "count": 1
+        },
+        {
+          "name": "Burning Bug",
+          "count": 1
+        },
+        {
+          "name": "Craw Juror",
+          "count": 1
+        },
+        {
+          "name": "Crawfather",
+          "count": 1
+        },
+        {
+          "name": "Shellwood Gnat",
+          "count": 1
+        },
+        {
+          "name": "Wood Wasp",
+          "count": 1
+        },
+        {
+          "name": "Furm",
+          "count": 1
+        },
+        {
+          "name": "Winged Furm",
+          "count": 1
+        },
+        {
+          "name": "Pharlid",
+          "count": 1
+        },
+        {
+          "name": "Pharlid Diver",
+          "count": 1
+        },
+        {
+          "name": "Pokenabbin",
+          "count": 1
+        },
+        {
+          "name": "Great Conchfly",
+          "count": 1
+        },
+        {
+          "name": "Crustcrag",
+          "count": 1
+        },
+        {
+          "name": "Yumama",
+          "count": 1
+        },
+        {
+          "name": "Karaka",
+          "count": 1
+        },
+        {
+          "name": "Voltvyrm",
+          "count": 1
+        },
+        {
+          "name": "Underworker",
+          "count": 1
+        },
+        {
+          "name": "Underloft",
+          "count": 1
+        },
+        {
+          "name": "Choir Flyer",
+          "count": 1
+        },
+        {
+          "name": "Choir Clapper",
+          "count": 1
+        },
+        {
+          "name": "Clawmaiden",
+          "count": 1
+        },
+        {
+          "name": "The Unravelled",
+          "count": 1
+        },
+        {
+          "name": "Cogwork Crawler",
+          "count": 1
+        },
+        {
+          "name": "Tormented Trobbio",
+          "count": 1
+        },
+        {
+          "name": "Shadow Charger",
+          "count": 1
+        },
+        {
+          "name": "Void Mass",
+          "count": 1
+        },
+        {
+          "name": "Garpid",
+          "count": 1
+        },
+        {
+          "name": "Grand Mother Silk",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source": "hollow-knight-silksong-abilities",
+      "entries": [
+        {
+          "name": "Silkspear",
+          "count": 1
+        },
+        {
+          "name": "Sharpdart",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source": "hollow-knight-silksong-characters",
+      "entries": [
+        {
+          "name": "Forge Daughter",
+          "count": 1
+        },
+        {
+          "name": "Grindle",
+          "count": 1
+        },
+        {
+          "name": "Relic Seeker Scrounge",
+          "count": 1
+        },
+        {
+          "name": "Flick the Fixer",
+          "count": 1
+        },
+        {
+          "name": "Beastlings",
+          "count": 1
+        },
+        {
+          "name": "Broodling",
+          "count": 1
+        },
+        {
+          "name": "Fayforn",
+          "count": 1
+        },
+        {
+          "name": "Weary Pilgrim",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source": "hollow-knight-silksong-crests",
+      "entries": [
+        {
+          "name": "Wanderer Crest",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source": "hollow-knight-silksong-tools",
+      "entries": [
+        {
+          "name": "Straight Pin",
+          "count": 1
+        },
+        {
+          "name": "Pimpillo",
+          "count": 1
+        },
+        {
+          "name": "Voltvessels",
+          "count": 1
+        },
+        {
+          "name": "Flintslate",
+          "count": 1
+        },
+        {
+          "name": "Plasmium Phial",
+          "count": 1
+        },
+        {
+          "name": "Magma Bell",
+          "count": 1
+        },
+        {
+          "name": "Warding Bell",
+          "count": 1
+        },
+        {
+          "name": "Memory Crystal",
+          "count": 1
+        },
+        {
+          "name": "Snitch Pick",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

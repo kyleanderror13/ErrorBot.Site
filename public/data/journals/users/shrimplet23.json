@@ -1,11 +1,13 @@
-[
-  {
-    "source": "hollow-knight-charms",
-    "entries": [
-      {
-        "name": "Unbreakable Strength",
-        "count": 1
-      }
-    ]
-  }
-]
+{
+  "sources": [
+    {
+      "source": "hollow-knight-charms",
+      "entries": [
+        {
+          "name": "Unbreakable Strength",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

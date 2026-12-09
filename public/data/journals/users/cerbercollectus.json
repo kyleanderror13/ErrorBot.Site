@@ -1,11 +1,13 @@
-[
-  {
-    "source": "hollow-knight-journal",
-    "entries": [
-      {
-        "name": "Husk Hornhead",
-        "count": 1
-      }
-    ]
-  }
-]
+{
+  "sources": [
+    {
+      "source": "hollow-knight-journal",
+      "entries": [
+        {
+          "name": "Husk Hornhead",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

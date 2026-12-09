@@ -1,127 +1,129 @@
-[
-  {
-    "source": "hollow-knight-journal",
-    "entries": [
-      {
-        "name": "False Knight",
-        "count": 1
-      },
-      {
-        "name": "Durandoo",
-        "count": 1
-      },
-      {
-        "name": "Great Hopper",
-        "count": 1
-      },
-      {
-        "name": "Shade",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "source": "hollow-knight-silksong-journal",
-    "entries": [
-      {
-        "name": "Kilik",
-        "count": 1
-      },
-      {
-        "name": "Grom",
-        "count": 1
-      },
-      {
-        "name": "Pilgrim Hornfly",
-        "count": 1
-      },
-      {
-        "name": "Pilgrim Hulk",
-        "count": 1
-      },
-      {
-        "name": "Skarr Stalker",
-        "count": 1
-      },
-      {
-        "name": "Mitemother",
-        "count": 1
-      },
-      {
-        "name": "Conchfly",
-        "count": 1
-      },
-      {
-        "name": "Yumama",
-        "count": 1
-      },
-      {
-        "name": "Yago",
-        "count": 1
-      },
-      {
-        "name": "Corrcrust Karaka",
-        "count": 1
-      },
-      {
-        "name": "Watcher at the Edge",
-        "count": 1
-      },
-      {
-        "name": "Underloft",
-        "count": 1
-      },
-      {
-        "name": "Choir Bellbearer",
-        "count": 1
-      },
-      {
-        "name": "Cogwork Clapper",
-        "count": 1
-      },
-      {
-        "name": "Driftlin",
-        "count": 1
-      },
-      {
-        "name": "Mnemonord",
-        "count": 1
-      },
-      {
-        "name": "Leaf Roller",
-        "count": 1
-      },
-      {
-        "name": "Summoned Saviour",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "source": "hollow-knight-silksong-crests",
-    "entries": [
-      {
-        "name": "Hunter Crest",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "source": "hollow-knight-silksong-tools",
-    "entries": [
-      {
-        "name": "Memory Crystal",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "source": "hollow-knight-silksong-characters",
-    "entries": [
-      {
-        "name": "Bell Hermit",
-        "count": 1
-      }
-    ]
-  }
-]
+{
+  "sources": [
+    {
+      "source": "hollow-knight-journal",
+      "entries": [
+        {
+          "name": "False Knight",
+          "count": 1
+        },
+        {
+          "name": "Durandoo",
+          "count": 1
+        },
+        {
+          "name": "Great Hopper",
+          "count": 1
+        },
+        {
+          "name": "Shade",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source": "hollow-knight-silksong-journal",
+      "entries": [
+        {
+          "name": "Kilik",
+          "count": 1
+        },
+        {
+          "name": "Grom",
+          "count": 1
+        },
+        {
+          "name": "Pilgrim Hornfly",
+          "count": 1
+        },
+        {
+          "name": "Pilgrim Hulk",
+          "count": 1
+        },
+        {
+          "name": "Skarr Stalker",
+          "count": 1
+        },
+        {
+          "name": "Mitemother",
+          "count": 1
+        },
+        {
+          "name": "Conchfly",
+          "count": 1
+        },
+        {
+          "name": "Yumama",
+          "count": 1
+        },
+        {
+          "name": "Yago",
+          "count": 1
+        },
+        {
+          "name": "Corrcrust Karaka",
+          "count": 1
+        },
+        {
+          "name": "Watcher at the Edge",
+          "count": 1
+        },
+        {
+          "name": "Underloft",
+          "count": 1
+        },
+        {
+          "name": "Choir Bellbearer",
+          "count": 1
+        },
+        {
+          "name": "Cogwork Clapper",
+          "count": 1
+        },
+        {
+          "name": "Driftlin",
+          "count": 1
+        },
+        {
+          "name": "Mnemonord",
+          "count": 1
+        },
+        {
+          "name": "Leaf Roller",
+          "count": 1
+        },
+        {
+          "name": "Summoned Saviour",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source": "hollow-knight-silksong-characters",
+      "entries": [
+        {
+          "name": "Bell Hermit",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source": "hollow-knight-silksong-crests",
+      "entries": [
+        {
+          "name": "Hunter Crest",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source": "hollow-knight-silksong-tools",
+      "entries": [
+        {
+          "name": "Memory Crystal",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

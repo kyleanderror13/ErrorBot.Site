@@ -1,19 +1,21 @@
-[
-  {
-    "source": "hollow-knight-silksong-journal",
-    "entries": [
-      {
-        "name": "Cragglite",
-        "count": 1
-      },
-      {
-        "name": "Roachcatcher",
-        "count": 1
-      },
-      {
-        "name": "Pharlid",
-        "count": 1
-      }
-    ]
-  }
-]
+{
+  "sources": [
+    {
+      "source": "hollow-knight-silksong-journal",
+      "entries": [
+        {
+          "name": "Cragglite",
+          "count": 1
+        },
+        {
+          "name": "Roachcatcher",
+          "count": 1
+        },
+        {
+          "name": "Pharlid",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

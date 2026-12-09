@@ -1,85 +1,87 @@
-[
-  {
-    "source": "hollow-knight-journal",
-    "entries": [
-      {
-        "name": "Goam",
-        "count": 1
-      },
-      {
-        "name": "Husk Dandy",
-        "count": 1
-      },
-      {
-        "name": "Dung Defender",
-        "count": 1
-      },
-      {
-        "name": "Flukemarm",
-        "count": 1
-      },
-      {
-        "name": "Deephunter",
-        "count": 1
-      },
-      {
-        "name": "Stalking Devout",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "source": "hollow-knight-silksong-journal",
-    "entries": [
-      {
-        "name": "Skull Scuttler",
-        "count": 1
-      },
-      {
-        "name": "Skullwing",
-        "count": 1
-      },
-      {
-        "name": "Kilik",
-        "count": 1
-      },
-      {
-        "name": "Hardbone Elder",
-        "count": 1
-      },
-      {
-        "name": "Skarrsinger Karmelita",
-        "count": 1
-      },
-      {
-        "name": "Splinterhorn",
-        "count": 1
-      },
-      {
-        "name": "Driznit",
-        "count": 1
-      },
-      {
-        "name": "Dregwheel",
-        "count": 1
-      },
-      {
-        "name": "Vaultkeeper",
-        "count": 1
-      },
-      {
-        "name": "Leaf Glider",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "source": "hollow-knight-characters",
-    "entries": [
-      {
-        "name": "Divine",
-        "count": 1
-      }
-    ]
-  }
-]
+{
+  "sources": [
+    {
+      "source": "hollow-knight-journal",
+      "entries": [
+        {
+          "name": "Goam",
+          "count": 1
+        },
+        {
+          "name": "Husk Dandy",
+          "count": 1
+        },
+        {
+          "name": "Dung Defender",
+          "count": 1
+        },
+        {
+          "name": "Flukemarm",
+          "count": 1
+        },
+        {
+          "name": "Deephunter",
+          "count": 1
+        },
+        {
+          "name": "Stalking Devout",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source": "hollow-knight-characters",
+      "entries": [
+        {
+          "name": "Divine",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source": "hollow-knight-silksong-journal",
+      "entries": [
+        {
+          "name": "Skull Scuttler",
+          "count": 1
+        },
+        {
+          "name": "Skullwing",
+          "count": 1
+        },
+        {
+          "name": "Kilik",
+          "count": 1
+        },
+        {
+          "name": "Hardbone Elder",
+          "count": 1
+        },
+        {
+          "name": "Skarrsinger Karmelita",
+          "count": 1
+        },
+        {
+          "name": "Splinterhorn",
+          "count": 1
+        },
+        {
+          "name": "Driznit",
+          "count": 1
+        },
+        {
+          "name": "Dregwheel",
+          "count": 1
+        },
+        {
+          "name": "Vaultkeeper",
+          "count": 1
+        },
+        {
+          "name": "Leaf Glider",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

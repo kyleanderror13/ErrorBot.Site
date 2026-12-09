@@ -1,20 +1,22 @@
-[
-  {
-    "source": "hollow-knight-journal",
-    "entries": [
-      {
-        "name": "Violent Husk",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "source": "hollow-knight-silksong-tools",
-    "entries": [
-      {
-        "name": "Throwing Ring",
-        "count": 1
-      }
-    ]
-  }
-]
+{
+  "sources": [
+    {
+      "source": "hollow-knight-journal",
+      "entries": [
+        {
+          "name": "Violent Husk",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source": "hollow-knight-silksong-tools",
+      "entries": [
+        {
+          "name": "Throwing Ring",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

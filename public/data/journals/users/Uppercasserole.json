@@ -1,45 +1,47 @@
-[
-  {
-    "source": "hollow-knight-journal",
-    "entries": [
-      {
-        "name": "Crawlid",
-        "count": 1
-      },
-      {
-        "name": "Ooma",
-        "count": 1
-      },
-      {
-        "name": "Crystal Guardian",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "source": "hollow-knight-silksong-journal",
-    "entries": [
-      {
-        "name": "Craw Juror",
-        "count": 1
-      },
-      {
-        "name": "Pendragor",
-        "count": 1
-      },
-      {
-        "name": "Lost Lace",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "source": "hollow-knight-abilities",
-    "entries": [
-      {
-        "name": "Desolate Dive",
-        "count": 1
-      }
-    ]
-  }
-]
+{
+  "sources": [
+    {
+      "source": "hollow-knight-journal",
+      "entries": [
+        {
+          "name": "Crawlid",
+          "count": 1
+        },
+        {
+          "name": "Ooma",
+          "count": 1
+        },
+        {
+          "name": "Crystal Guardian",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source": "hollow-knight-abilities",
+      "entries": [
+        {
+          "name": "Desolate Dive",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source": "hollow-knight-silksong-journal",
+      "entries": [
+        {
+          "name": "Craw Juror",
+          "count": 1
+        },
+        {
+          "name": "Pendragor",
+          "count": 1
+        },
+        {
+          "name": "Lost Lace",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}
