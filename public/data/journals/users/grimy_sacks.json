@@ -1,6 +1,6 @@
 [
   {
-    "entrySource": "HollowKnightJournal",
+    "source": "hollow-knight-journal",
     "entries": [
       {
         "name": "Vengefly King",
@@ -65,7 +65,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongJournal",
+    "source": "hollow-knight-silksong-journal",
     "entries": [
       {
         "name": "Moss Mother",
@@ -190,7 +190,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightCharms",
+    "source": "hollow-knight-charms",
     "entries": [
       {
         "name": "Thorns of Agony",
@@ -203,7 +203,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongCrests",
+    "source": "hollow-knight-silksong-crests",
     "entries": [
       {
         "name": "Architect Crest",
@@ -212,7 +212,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongTools",
+    "source": "hollow-knight-silksong-tools",
     "entries": [
       {
         "name": "Pollip Pouch",
@@ -229,7 +229,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightCharacters",
+    "source": "hollow-knight-characters",
     "entries": [
       {
         "name": "Nailsmith",
@@ -246,7 +246,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongCharacters",
+    "source": "hollow-knight-silksong-characters",
     "entries": [
       {
         "name": "Kratt",

@@ -1,6 +1,6 @@
 [
   {
-    "entrySource": "HollowKnightJournal",
+    "source": "hollow-knight-journal",
     "entries": [
       {
         "name": "Fungling",
@@ -25,7 +25,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongJournal",
+    "source": "hollow-knight-silksong-journal",
     "entries": [
       {
         "name": "Overgrown Pilgrim",
@@ -66,7 +66,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightCharms",
+    "source": "hollow-knight-charms",
     "entries": [
       {
         "name": "Grubsong",
@@ -75,7 +75,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongCrests",
+    "source": "hollow-knight-silksong-crests",
     "entries": [
       {
         "name": "Hunter Crest Evolved",
@@ -88,7 +88,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongTools",
+    "source": "hollow-knight-silksong-tools",
     "entries": [
       {
         "name": "Silkshot (Original)",
@@ -101,7 +101,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightCharacters",
+    "source": "hollow-knight-characters",
     "entries": [
       {
         "name": "Seer",
@@ -110,7 +110,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongCharacters",
+    "source": "hollow-knight-silksong-characters",
     "entries": [
       {
         "name": "Fearful Pilgrim",

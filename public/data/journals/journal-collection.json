@@ -1,43 +1,43 @@
 {
   "sources": [
     {
-      "entrySource": "HollowKnightJournal",
+      "source": "hollow-knight-journal",
       "totalCount": 168
     },
     {
-      "entrySource": "HollowKnightSilksongJournal",
-      "totalCount": 237
-    },
-    {
-      "entrySource": "HollowKnightCharms",
-      "totalCount": 45
-    },
-    {
-      "entrySource": "HollowKnightSilksongCrests",
-      "totalCount": 10
-    },
-    {
-      "entrySource": "HollowKnightSilksongTools",
-      "totalCount": 57
-    },
-    {
-      "entrySource": "HollowKnightCharacters",
-      "totalCount": 44
-    },
-    {
-      "entrySource": "HollowKnightSilksongCharacters",
-      "totalCount": 65
-    },
-    {
-      "entrySource": "HollowKnightSilksongAbilities",
-      "totalCount": 24
-    },
-    {
-      "entrySource": "HollowKnightAbilities",
+      "source": "hollow-knight-abilities",
       "totalCount": 22
     },
     {
-      "entrySource": "RyanGoslingCharacters",
+      "source": "hollow-knight-characters",
+      "totalCount": 44
+    },
+    {
+      "source": "hollow-knight-charms",
+      "totalCount": 45
+    },
+    {
+      "source": "hollow-knight-silksong-journal",
+      "totalCount": 237
+    },
+    {
+      "source": "hollow-knight-silksong-abilities",
+      "totalCount": 24
+    },
+    {
+      "source": "hollow-knight-silksong-characters",
+      "totalCount": 65
+    },
+    {
+      "source": "hollow-knight-silksong-crests",
+      "totalCount": 10
+    },
+    {
+      "source": "hollow-knight-silksong-tools",
+      "totalCount": 57
+    },
+    {
+      "source": "ryan-gosling-characters",
       "totalCount": 39
     }
   ],

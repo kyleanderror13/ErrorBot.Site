@@ -1,6 +1,6 @@
 [
   {
-    "entrySource": "HollowKnightJournal",
+    "source": "hollow-knight-journal",
     "entries": [
       {
         "name": "False Knight",
@@ -21,7 +21,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongJournal",
+    "source": "hollow-knight-silksong-journal",
     "entries": [
       {
         "name": "Kilik",
@@ -98,7 +98,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongCrests",
+    "source": "hollow-knight-silksong-crests",
     "entries": [
       {
         "name": "Hunter Crest",
@@ -107,7 +107,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongTools",
+    "source": "hollow-knight-silksong-tools",
     "entries": [
       {
         "name": "Memory Crystal",
@@ -116,7 +116,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongCharacters",
+    "source": "hollow-knight-silksong-characters",
     "entries": [
       {
         "name": "Bell Hermit",

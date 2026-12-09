@@ -1,6 +1,6 @@
 [
   {
-    "entrySource": "HollowKnightJournal",
+    "source": "hollow-knight-journal",
     "entries": [
       {
         "name": "Vengefly King",
@@ -97,7 +97,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongJournal",
+    "source": "hollow-knight-silksong-journal",
     "entries": [
       {
         "name": "Moss Mother",
@@ -270,7 +270,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightCharms",
+    "source": "hollow-knight-charms",
     "entries": [
       {
         "name": "Fragile Heart",
@@ -299,7 +299,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongCrests",
+    "source": "hollow-knight-silksong-crests",
     "entries": [
       {
         "name": "Wanderer Crest",
@@ -308,7 +308,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongTools",
+    "source": "hollow-knight-silksong-tools",
     "entries": [
       {
         "name": "Straight Pin",
@@ -349,7 +349,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightCharacters",
+    "source": "hollow-knight-characters",
     "entries": [
       {
         "name": "Confessor Jiji",
@@ -370,7 +370,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongCharacters",
+    "source": "hollow-knight-silksong-characters",
     "entries": [
       {
         "name": "Forge Daughter",
@@ -407,7 +407,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongAbilities",
+    "source": "hollow-knight-silksong-abilities",
     "entries": [
       {
         "name": "Silkspear",
@@ -420,7 +420,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightAbilities",
+    "source": "hollow-knight-abilities",
     "entries": [
       {
         "name": "Descending Dark",

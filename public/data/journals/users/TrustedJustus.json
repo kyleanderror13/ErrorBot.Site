@@ -1,6 +1,6 @@
 [
   {
-    "entrySource": "HollowKnightJournal",
+    "source": "hollow-knight-journal",
     "entries": [
       {
         "name": "Goam",
@@ -29,7 +29,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongJournal",
+    "source": "hollow-knight-silksong-journal",
     "entries": [
       {
         "name": "Skull Scuttler",
@@ -74,7 +74,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightCharacters",
+    "source": "hollow-knight-characters",
     "entries": [
       {
         "name": "Divine",

@@ -1,6 +1,6 @@
 [
   {
-    "entrySource": "HollowKnightSilksongJournal",
+    "source": "hollow-knight-silksong-journal",
     "entries": [
       {
         "name": "Great Conchfly",
@@ -13,7 +13,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightCharms",
+    "source": "hollow-knight-charms",
     "entries": [
       {
         "name": "Dashmaster",

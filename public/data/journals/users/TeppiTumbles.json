@@ -1,6 +1,6 @@
 [
   {
-    "entrySource": "HollowKnightJournal",
+    "source": "hollow-knight-journal",
     "entries": [
       {
         "name": "Ambloom",
@@ -41,7 +41,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongJournal",
+    "source": "hollow-knight-silksong-journal",
     "entries": [
       {
         "name": "Vaultborn",
@@ -50,7 +50,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightCharms",
+    "source": "hollow-knight-charms",
     "entries": [
       {
         "name": "Wayward Compass",
@@ -67,7 +67,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongCrests",
+    "source": "hollow-knight-silksong-crests",
     "entries": [
       {
         "name": "Hunter Crest Evolved",
@@ -76,7 +76,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongTools",
+    "source": "hollow-knight-silksong-tools",
     "entries": [
       {
         "name": "Sawtooth Circlet",

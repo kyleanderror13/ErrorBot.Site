@@ -1,6 +1,6 @@
 [
   {
-    "entrySource": "HollowKnightJournal",
+    "source": "hollow-knight-journal",
     "entries": [
       {
         "name": "Squit",
@@ -57,7 +57,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongJournal",
+    "source": "hollow-knight-silksong-journal",
     "entries": [
       {
         "name": "Marrowmaw",
@@ -90,7 +90,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightCharms",
+    "source": "hollow-knight-charms",
     "entries": [
       {
         "name": "Gathering Swarm",
@@ -119,7 +119,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongCrests",
+    "source": "hollow-knight-silksong-crests",
     "entries": [
       {
         "name": "Cloakless",
@@ -128,7 +128,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongTools",
+    "source": "hollow-knight-silksong-tools",
     "entries": [
       {
         "name": "Pimpillo",
@@ -157,7 +157,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongCharacters",
+    "source": "hollow-knight-silksong-characters",
     "entries": [
       {
         "name": "Frey",
@@ -166,7 +166,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightAbilities",
+    "source": "hollow-knight-abilities",
     "entries": [
       {
         "name": "Abyss Shriek",
@@ -187,7 +187,7 @@
     ]
   },
   {
-    "entrySource": "RyanGoslingCharacters",
+    "source": "ryan-gosling-characters",
     "entries": [
       {
         "name": "Dad",

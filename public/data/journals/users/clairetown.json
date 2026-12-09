@@ -1,6 +1,6 @@
 [
   {
-    "entrySource": "HollowKnightJournal",
+    "source": "hollow-knight-journal",
     "entries": [
       {
         "name": "Maggot",
@@ -49,7 +49,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongJournal",
+    "source": "hollow-knight-silksong-journal",
     "entries": [
       {
         "name": "Skull Brute",
@@ -198,7 +198,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightCharms",
+    "source": "hollow-knight-charms",
     "entries": [
       {
         "name": "Fragile Strength",
@@ -223,7 +223,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongCrests",
+    "source": "hollow-knight-silksong-crests",
     "entries": [
       {
         "name": "Reaper Crest",
@@ -232,7 +232,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongTools",
+    "source": "hollow-knight-silksong-tools",
     "entries": [
       {
         "name": "Longpin",
@@ -277,7 +277,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightCharacters",
+    "source": "hollow-knight-characters",
     "entries": [
       {
         "name": "Cornifer",
@@ -294,7 +294,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongCharacters",
+    "source": "hollow-knight-silksong-characters",
     "entries": [
       {
         "name": "Twelfth Architect",
@@ -363,7 +363,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongAbilities",
+    "source": "hollow-knight-silksong-abilities",
     "entries": [
       {
         "name": "Swift Step",
@@ -376,7 +376,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightAbilities",
+    "source": "hollow-knight-abilities",
     "entries": [
       {
         "name": "Vengeful Spirit",
@@ -393,7 +393,7 @@
     ]
   },
   {
-    "entrySource": "RyanGoslingCharacters",
+    "source": "ryan-gosling-characters",
     "entries": [
       {
         "name": "Colt Seavers",

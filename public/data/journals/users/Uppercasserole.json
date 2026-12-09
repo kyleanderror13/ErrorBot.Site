@@ -1,6 +1,6 @@
 [
   {
-    "entrySource": "HollowKnightJournal",
+    "source": "hollow-knight-journal",
     "entries": [
       {
         "name": "Crawlid",
@@ -17,7 +17,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongJournal",
+    "source": "hollow-knight-silksong-journal",
     "entries": [
       {
         "name": "Craw Juror",
@@ -34,7 +34,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightAbilities",
+    "source": "hollow-knight-abilities",
     "entries": [
       {
         "name": "Desolate Dive",

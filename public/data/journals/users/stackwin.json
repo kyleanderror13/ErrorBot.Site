@@ -1,6 +1,6 @@
 [
   {
-    "entrySource": "HollowKnightJournal",
+    "source": "hollow-knight-journal",
     "entries": [
       {
         "name": "Vengefly",
@@ -105,7 +105,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongJournal",
+    "source": "hollow-knight-silksong-journal",
     "entries": [
       {
         "name": "Beastfly",
@@ -162,7 +162,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightCharms",
+    "source": "hollow-knight-charms",
     "entries": [
       {
         "name": "Soul Catcher",
@@ -199,7 +199,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongCrests",
+    "source": "hollow-knight-silksong-crests",
     "entries": [
       {
         "name": "Architect Crest",
@@ -216,7 +216,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongTools",
+    "source": "hollow-knight-silksong-tools",
     "entries": [
       {
         "name": "Curvesickle",
@@ -257,7 +257,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightCharacters",
+    "source": "hollow-knight-characters",
     "entries": [
       {
         "name": "Little Fool",
@@ -294,7 +294,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongCharacters",
+    "source": "hollow-knight-silksong-characters",
     "entries": [
       {
         "name": "Mottled Skarr",
@@ -319,7 +319,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightSilksongAbilities",
+    "source": "hollow-knight-silksong-abilities",
     "entries": [
       {
         "name": "Needolin",
@@ -336,7 +336,7 @@
     ]
   },
   {
-    "entrySource": "HollowKnightAbilities",
+    "source": "hollow-knight-abilities",
     "entries": [
       {
         "name": "Isma's Tear",
@@ -345,7 +345,7 @@
     ]
   },
   {
-    "entrySource": "RyanGoslingCharacters",
+    "source": "ryan-gosling-characters",
     "entries": [
       {
         "name": "Courtland Gentry",
