@@ -1,4 +1,46 @@
 {
+  "sources": [
+    {
+      "entrySource": "HollowKnightJournal",
+      "totalCount": 168
+    },
+    {
+      "entrySource": "HollowKnightSilksongJournal",
+      "totalCount": 237
+    },
+    {
+      "entrySource": "HollowKnightCharms",
+      "totalCount": 45
+    },
+    {
+      "entrySource": "HollowKnightSilksongCrests",
+      "totalCount": 10
+    },
+    {
+      "entrySource": "HollowKnightSilksongTools",
+      "totalCount": 57
+    },
+    {
+      "entrySource": "HollowKnightCharacters",
+      "totalCount": 44
+    },
+    {
+      "entrySource": "HollowKnightSilksongCharacters",
+      "totalCount": 65
+    },
+    {
+      "entrySource": "HollowKnightSilksongAbilities",
+      "totalCount": 24
+    },
+    {
+      "entrySource": "HollowKnightAbilities",
+      "totalCount": 22
+    },
+    {
+      "entrySource": "RyanGoslingCharacters",
+      "totalCount": 39
+    }
+  ],
   "users": [
     {
       "userName": "adeeduhs",
