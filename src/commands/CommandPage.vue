@@ -26,7 +26,7 @@
         </template>
 
         <Column field="" header="" style="width: 24px">
-          <template #body="{ data }">
+          <template #body="">
             <i class="pi pi-code" style="font-size: 18px;" />
           </template>
         </Column>        
