@@ -1,0 +1,24 @@
+[
+  {
+    "entrySource": "HollowKnightSilksongJournal",
+    "entries": [
+      {
+        "name": "Great Conchfly",
+        "count": 1
+      },
+      {
+        "name": "Choir Hornhead",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "HollowKnightCharms",
+    "entries": [
+      {
+        "name": "Dashmaster",
+        "count": 1
+      }
+    ]
+  }
+]

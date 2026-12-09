@@ -1,0 +1,37 @@
+[
+  {
+    "entrySource": "HollowKnightJournal",
+    "entries": [
+      {
+        "name": "Great Nailsage Sly",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "HollowKnightSilksongJournal",
+    "entries": [
+      {
+        "name": "Lavalug",
+        "count": 1
+      },
+      {
+        "name": "Memoria",
+        "count": 1
+      },
+      {
+        "name": "Penitent",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "HollowKnightSilksongTools",
+    "entries": [
+      {
+        "name": "Compass",
+        "count": 1
+      }
+    ]
+  }
+]

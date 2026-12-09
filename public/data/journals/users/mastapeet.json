@@ -1,0 +1,24 @@
+[
+  {
+    "entrySource": "HollowKnightJournal",
+    "entries": [
+      {
+        "name": "Violent Husk",
+        "count": 1
+      },
+      {
+        "name": "Sharp Baldur",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "HollowKnightSilksongJournal",
+    "entries": [
+      {
+        "name": "Mnemonid",
+        "count": 1
+      }
+    ]
+  }
+]

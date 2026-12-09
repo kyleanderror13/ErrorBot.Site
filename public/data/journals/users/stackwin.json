@@ -1,0 +1,388 @@
+[
+  {
+    "entrySource": "HollowKnightJournal",
+    "entries": [
+      {
+        "name": "Vengefly",
+        "count": 1
+      },
+      {
+        "name": "Gruzzer",
+        "count": 1
+      },
+      {
+        "name": "Gruz Mother",
+        "count": 1
+      },
+      {
+        "name": "Tiktik",
+        "count": 1
+      },
+      {
+        "name": "Aspid Hunter",
+        "count": 1
+      },
+      {
+        "name": "Aspid Mother",
+        "count": 1
+      },
+      {
+        "name": "Leaping Husk",
+        "count": 1
+      },
+      {
+        "name": "Husk Guard",
+        "count": 1
+      },
+      {
+        "name": "Menderbug",
+        "count": 1
+      },
+      {
+        "name": "Mosscreep",
+        "count": 1
+      },
+      {
+        "name": "Mossfly",
+        "count": 1
+      },
+      {
+        "name": "Obble",
+        "count": 1
+      },
+      {
+        "name": "Uumuu",
+        "count": 1
+      },
+      {
+        "name": "Shrumeling",
+        "count": 1
+      },
+      {
+        "name": "Shrumal Ogre",
+        "count": 1
+      },
+      {
+        "name": "Soul Twister",
+        "count": 1
+      },
+      {
+        "name": "The Collector",
+        "count": 1
+      },
+      {
+        "name": "Flukemarm",
+        "count": 1
+      },
+      {
+        "name": "Deepling",
+        "count": 1
+      },
+      {
+        "name": "Stalking Devout",
+        "count": 2
+      },
+      {
+        "name": "Hive Knight",
+        "count": 1
+      },
+      {
+        "name": "Death Loodle",
+        "count": 1
+      },
+      {
+        "name": "Xero",
+        "count": 1
+      },
+      {
+        "name": "Gorb",
+        "count": 1
+      },
+      {
+        "name": "Shade",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "HollowKnightSilksongJournal",
+    "entries": [
+      {
+        "name": "Beastfly",
+        "count": 1
+      },
+      {
+        "name": "Gromling",
+        "count": 1
+      },
+      {
+        "name": "Brushflit",
+        "count": 1
+      },
+      {
+        "name": "Fourth Chorus",
+        "count": 1
+      },
+      {
+        "name": "Wisp",
+        "count": 1
+      },
+      {
+        "name": "Bloatroach",
+        "count": 1
+      },
+      {
+        "name": "Shrine Guardian Seth",
+        "count": 1
+      },
+      {
+        "name": "Nyleth",
+        "count": 1
+      },
+      {
+        "name": "Judge",
+        "count": 1
+      },
+      {
+        "name": "Giant Drapemite",
+        "count": 1
+      },
+      {
+        "name": "Cogwork Hauler",
+        "count": 1
+      },
+      {
+        "name": "Broodmother",
+        "count": 1
+      },
+      {
+        "name": "Pendragor",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "HollowKnightCharms",
+    "entries": [
+      {
+        "name": "Soul Catcher",
+        "count": 1
+      },
+      {
+        "name": "Sprintmaster",
+        "count": 1
+      },
+      {
+        "name": "Unbreakable Greed",
+        "count": 1
+      },
+      {
+        "name": "Deep Focus",
+        "count": 1
+      },
+      {
+        "name": "Lifeblood Heart",
+        "count": 1
+      },
+      {
+        "name": "Lifeblood Core",
+        "count": 1
+      },
+      {
+        "name": "Shape of Unn",
+        "count": 1
+      },
+      {
+        "name": "Weaversong",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "HollowKnightSilksongCrests",
+    "entries": [
+      {
+        "name": "Architect Crest",
+        "count": 1
+      },
+      {
+        "name": "Cursed Crest",
+        "count": 1
+      },
+      {
+        "name": "Shaman Crest",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "HollowKnightSilksongTools",
+    "entries": [
+      {
+        "name": "Curvesickle",
+        "count": 1
+      },
+      {
+        "name": "Conchcutter",
+        "count": 1
+      },
+      {
+        "name": "Snare Setter",
+        "count": 1
+      },
+      {
+        "name": "Needle Phial",
+        "count": 1
+      },
+      {
+        "name": "Fractured Mask",
+        "count": 1
+      },
+      {
+        "name": "Magnetite Brooch",
+        "count": 1
+      },
+      {
+        "name": "Scuttlebrace",
+        "count": 1
+      },
+      {
+        "name": "Spider Strings",
+        "count": 1
+      },
+      {
+        "name": "Thief's Mark",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "HollowKnightCharacters",
+    "entries": [
+      {
+        "name": "Little Fool",
+        "count": 1
+      },
+      {
+        "name": "Nailmaster Oro",
+        "count": 1
+      },
+      {
+        "name": "Nailmaster Sheo",
+        "count": 1
+      },
+      {
+        "name": "Mister Mushroom",
+        "count": 1
+      },
+      {
+        "name": "Tiso",
+        "count": 1
+      },
+      {
+        "name": "Grey Mourner",
+        "count": 1
+      },
+      {
+        "name": "Myla",
+        "count": 1
+      },
+      {
+        "name": "Willoh",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "HollowKnightSilksongCharacters",
+    "entries": [
+      {
+        "name": "Mottled Skarr",
+        "count": 1
+      },
+      {
+        "name": "Mister Mushroom",
+        "count": 1
+      },
+      {
+        "name": "Moss Druid",
+        "count": 1
+      },
+      {
+        "name": "Sprintmaster Swift",
+        "count": 1
+      },
+      {
+        "name": "Conductor Ballador",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "HollowKnightSilksongAbilities",
+    "entries": [
+      {
+        "name": "Needolin",
+        "count": 1
+      },
+      {
+        "name": "Conductor's Melody",
+        "count": 1
+      },
+      {
+        "name": "Everbloom",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "HollowKnightAbilities",
+    "entries": [
+      {
+        "name": "Isma's Tear",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "RyanGoslingCharacters",
+    "entries": [
+      {
+        "name": "Courtland Gentry",
+        "count": 1
+      },
+      {
+        "name": "Greg Banks",
+        "count": 1
+      },
+      {
+        "name": "Hercules",
+        "count": 1
+      },
+      {
+        "name": "Jared Vennett",
+        "count": 1
+      },
+      {
+        "name": "Lars Lindstrom",
+        "count": 1
+      },
+      {
+        "name": "Matt Kalinsky",
+        "count": 1
+      },
+      {
+        "name": "Sebastian Wilder",
+        "count": 1
+      },
+      {
+        "name": "The Driver",
+        "count": 1
+      },
+      {
+        "name": "Zylus",
+        "count": 1
+      }
+    ]
+  }
+]

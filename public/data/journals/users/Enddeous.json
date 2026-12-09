@@ -1,0 +1,20 @@
+[
+  {
+    "entrySource": "HollowKnightSilksongJournal",
+    "entries": [
+      {
+        "name": "Beastfly",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "HollowKnightSilksongAbilities",
+    "entries": [
+      {
+        "name": "Thread Storm",
+        "count": 1
+      }
+    ]
+  }
+]

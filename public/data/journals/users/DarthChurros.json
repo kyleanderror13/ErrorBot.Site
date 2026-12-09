@@ -1,0 +1,423 @@
+[
+  {
+    "entrySource": "HollowKnightJournal",
+    "entries": [
+      {
+        "name": "Gruzzer",
+        "count": 1
+      },
+      {
+        "name": "Wandering Husk",
+        "count": 1
+      },
+      {
+        "name": "Entombed Husk",
+        "count": 1
+      },
+      {
+        "name": "Maggot",
+        "count": 1
+      },
+      {
+        "name": "Lifeseed",
+        "count": 1
+      },
+      {
+        "name": "Elder Baldur",
+        "count": 1
+      },
+      {
+        "name": "Squit",
+        "count": 1
+      },
+      {
+        "name": "Obble",
+        "count": 1
+      },
+      {
+        "name": "Moss Charger",
+        "count": 1
+      },
+      {
+        "name": "Moss Knight",
+        "count": 1
+      },
+      {
+        "name": "Durandoo",
+        "count": 1
+      },
+      {
+        "name": "Uumuu",
+        "count": 1
+      },
+      {
+        "name": "Shrumal Ogre",
+        "count": 1
+      },
+      {
+        "name": "Lance Sentry",
+        "count": 1
+      },
+      {
+        "name": "White Defender",
+        "count": 1
+      },
+      {
+        "name": "Flukemunga",
+        "count": 1
+      },
+      {
+        "name": "Husk Miner",
+        "count": 1
+      },
+      {
+        "name": "Slobbering Husk",
+        "count": 1
+      },
+      {
+        "name": "Garpede",
+        "count": 1
+      },
+      {
+        "name": "Shadow Creeper",
+        "count": 1
+      },
+      {
+        "name": "Lesser Mawlek",
+        "count": 1
+      },
+      {
+        "name": "Brooding Mawlek",
+        "count": 1
+      },
+      {
+        "name": "Hive Guardian",
+        "count": 1
+      },
+      {
+        "name": "Husk Hive",
+        "count": 1
+      },
+      {
+        "name": "Hive Knight",
+        "count": 1
+      },
+      {
+        "name": "Spiny Husk",
+        "count": 1
+      },
+      {
+        "name": "Traitor Lord",
+        "count": 1
+      },
+      {
+        "name": "Shielded Fool",
+        "count": 1
+      },
+      {
+        "name": "No Eyes",
+        "count": 1
+      },
+      {
+        "name": "Galien",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "HollowKnightSilksongJournal",
+    "entries": [
+      {
+        "name": "Aknid",
+        "count": 1
+      },
+      {
+        "name": "Vicious Caranid",
+        "count": 1
+      },
+      {
+        "name": "Marrowmaw",
+        "count": 1
+      },
+      {
+        "name": "Hoker",
+        "count": 1
+      },
+      {
+        "name": "Lavalug",
+        "count": 1
+      },
+      {
+        "name": "Deep Diver",
+        "count": 1
+      },
+      {
+        "name": "Skarr Scout",
+        "count": 1
+      },
+      {
+        "name": "Spear Skarr",
+        "count": 2
+      },
+      {
+        "name": "Skarrgard",
+        "count": 1
+      },
+      {
+        "name": "Tallcraw",
+        "count": 1
+      },
+      {
+        "name": "Roachkeeper",
+        "count": 1
+      },
+      {
+        "name": "Roachserver",
+        "count": 1
+      },
+      {
+        "name": "Shellwood Gnat",
+        "count": 1
+      },
+      {
+        "name": "Sister Splinter",
+        "count": 1
+      },
+      {
+        "name": "Phacia",
+        "count": 1
+      },
+      {
+        "name": "Judge",
+        "count": 1
+      },
+      {
+        "name": "Driznarga",
+        "count": 1
+      },
+      {
+        "name": "Pokenabbin",
+        "count": 1
+      },
+      {
+        "name": "Yuma",
+        "count": 1
+      },
+      {
+        "name": "Karak Gor",
+        "count": 1
+      },
+      {
+        "name": "Watcher at the Edge",
+        "count": 1
+      },
+      {
+        "name": "Drapefly",
+        "count": 1
+      },
+      {
+        "name": "Underscrub",
+        "count": 1
+      },
+      {
+        "name": "Choir Flyer",
+        "count": 1
+      },
+      {
+        "name": "Choristor",
+        "count": 1
+      },
+      {
+        "name": "Minister",
+        "count": 1
+      },
+      {
+        "name": "Mortician",
+        "count": 1
+      },
+      {
+        "name": "The Unravelled",
+        "count": 1
+      },
+      {
+        "name": "Guardfly",
+        "count": 2
+      },
+      {
+        "name": "Wardenfly",
+        "count": 1
+      },
+      {
+        "name": "Winged Lifeseed",
+        "count": 1
+      },
+      {
+        "name": "Plasmified Zango",
+        "count": 1
+      },
+      {
+        "name": "Shadow Charger",
+        "count": 1
+      },
+      {
+        "name": "Gloomsac",
+        "count": 1
+      },
+      {
+        "name": "Void Tendrils",
+        "count": 1
+      },
+      {
+        "name": "Wingmould",
+        "count": 1
+      },
+      {
+        "name": "Shakra",
+        "count": 1
+      },
+      {
+        "name": "Widow",
+        "count": 1
+      },
+      {
+        "name": "First Sinner",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "HollowKnightCharms",
+    "entries": [
+      {
+        "name": "Stalwart Shell",
+        "count": 1
+      },
+      {
+        "name": "Shaman Stone",
+        "count": 1
+      },
+      {
+        "name": "Soul Eater",
+        "count": 2
+      },
+      {
+        "name": "Unbreakable Greed",
+        "count": 1
+      },
+      {
+        "name": "Deep Focus",
+        "count": 1
+      },
+      {
+        "name": "Lifeblood Heart",
+        "count": 1
+      },
+      {
+        "name": "Lifeblood Core",
+        "count": 1
+      },
+      {
+        "name": "Dreamshield",
+        "count": 1
+      },
+      {
+        "name": "Grimmchild",
+        "count": 1
+      },
+      {
+        "name": "Kingsoul",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "HollowKnightSilksongCrests",
+    "entries": [
+      {
+        "name": "Shaman Crest",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "HollowKnightSilksongTools",
+    "entries": [
+      {
+        "name": "Silkshot (Twelfth Architect)",
+        "count": 1
+      },
+      {
+        "name": "Volt Filament",
+        "count": 1
+      },
+      {
+        "name": "Wreath of Purity",
+        "count": 1
+      },
+      {
+        "name": "Longclaw",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "HollowKnightCharacters",
+    "entries": [
+      {
+        "name": "The Last Stag",
+        "count": 1
+      },
+      {
+        "name": "Bardoon",
+        "count": 1
+      },
+      {
+        "name": "Nymm",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "HollowKnightSilksongCharacters",
+    "entries": [
+      {
+        "name": "Creige",
+        "count": 1
+      },
+      {
+        "name": "Pinmaster Plinney",
+        "count": 1
+      },
+      {
+        "name": "Vog",
+        "count": 1
+      },
+      {
+        "name": "Eva",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "HollowKnightSilksongAbilities",
+    "entries": [
+      {
+        "name": "Sylphsong",
+        "count": 1
+      },
+      {
+        "name": "Silk Heart",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "HollowKnightAbilities",
+    "entries": [
+      {
+        "name": "Awoken Dream Nail",
+        "count": 1
+      }
+    ]
+  }
+]

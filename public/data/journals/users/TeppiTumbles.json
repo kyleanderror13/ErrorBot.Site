@@ -1,0 +1,87 @@
+[
+  {
+    "entrySource": "HollowKnightJournal",
+    "entries": [
+      {
+        "name": "Ambloom",
+        "count": 1
+      },
+      {
+        "name": "Fungoon",
+        "count": 1
+      },
+      {
+        "name": "Shrumeling",
+        "count": 1
+      },
+      {
+        "name": "Shardmite",
+        "count": 1
+      },
+      {
+        "name": "Boofly",
+        "count": 1
+      },
+      {
+        "name": "Sturdy Fool",
+        "count": 1
+      },
+      {
+        "name": "Volt Twister",
+        "count": 1
+      },
+      {
+        "name": "Marmu",
+        "count": 1
+      },
+      {
+        "name": "Hunter's Mark",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "HollowKnightSilksongJournal",
+    "entries": [
+      {
+        "name": "Vaultborn",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "HollowKnightCharms",
+    "entries": [
+      {
+        "name": "Wayward Compass",
+        "count": 1
+      },
+      {
+        "name": "Stalwart Shell",
+        "count": 1
+      },
+      {
+        "name": "Sharp Shadow",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "HollowKnightSilksongCrests",
+    "entries": [
+      {
+        "name": "Hunter Crest Evolved",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "HollowKnightSilksongTools",
+    "entries": [
+      {
+        "name": "Sawtooth Circlet",
+        "count": 1
+      }
+    ]
+  }
+]

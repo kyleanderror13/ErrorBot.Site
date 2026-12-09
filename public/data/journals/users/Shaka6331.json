@@ -1,0 +1,121 @@
+[
+  {
+    "entrySource": "HollowKnightJournal",
+    "entries": [
+      {
+        "name": "Fungling",
+        "count": 1
+      },
+      {
+        "name": "Mantis Youth",
+        "count": 1
+      },
+      {
+        "name": "Shardmite",
+        "count": 1
+      },
+      {
+        "name": "Glimback",
+        "count": 1
+      },
+      {
+        "name": "Hunter's Mark",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "HollowKnightSilksongJournal",
+    "entries": [
+      {
+        "name": "Overgrown Pilgrim",
+        "count": 1
+      },
+      {
+        "name": "Dreg Catcher",
+        "count": 1
+      },
+      {
+        "name": "Swamp Squit",
+        "count": 1
+      },
+      {
+        "name": "Memoria",
+        "count": 1
+      },
+      {
+        "name": "Scabfly",
+        "count": 1
+      },
+      {
+        "name": "Kindanir",
+        "count": 1
+      },
+      {
+        "name": "Skrill",
+        "count": 1
+      },
+      {
+        "name": "Grand Mother Silk",
+        "count": 1
+      },
+      {
+        "name": "Lost Lace",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "HollowKnightCharms",
+    "entries": [
+      {
+        "name": "Grubsong",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "HollowKnightSilksongCrests",
+    "entries": [
+      {
+        "name": "Hunter Crest Evolved",
+        "count": 1
+      },
+      {
+        "name": "Witch Crest",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "HollowKnightSilksongTools",
+    "entries": [
+      {
+        "name": "Silkshot (Original)",
+        "count": 1
+      },
+      {
+        "name": "Weighted Belt",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "HollowKnightCharacters",
+    "entries": [
+      {
+        "name": "Seer",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "entrySource": "HollowKnightSilksongCharacters",
+    "entries": [
+      {
+        "name": "Fearful Pilgrim",
+        "count": 1
+      }
+    ]
+  }
+]
