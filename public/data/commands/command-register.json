@@ -201,7 +201,8 @@
     },
     {
       "name": "song",
-      "description": "Details about the currently playing song."
+      "description": "Details about the currently playing song.",
+      "availability": "Only available when music is playing."
     },
     {
       "name": "tryday",
