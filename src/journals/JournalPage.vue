@@ -36,8 +36,8 @@
         >
           <template v-if="userSources">
             <div v-for="source in userSources" :key="source.source">
-              <div class="collection-source">
-                <div>
+              <div class="collection-card">
+                <div class="collection-source">
                   {{ formatSource(source.source).toUpperCase() }}
                 </div>
                 <div class="collection-completion">
@@ -306,19 +306,22 @@ function formatEntryText(entry: JournalUserEntry): string {
   min-width: 0;
 }
 
-.collection-source {
-  font-size: 22px;
-  font-weight: bold;
+.collection-card {
   padding: 16px 14px;
   border-radius: 8px 8px 0px 0px;
   border: 1px solid var(--brand-border);
   transition: all 0.15s;
   background: var(--brand-surface-2);
   position: relative;
+  width: 100%;
+}
+
+.collection-source {
+  font-size: 22px;
+  font-weight: bold;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
-  width: 100%;
 }
 
 .collection-completion {
