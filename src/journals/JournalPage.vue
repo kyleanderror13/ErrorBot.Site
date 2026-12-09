@@ -73,7 +73,7 @@
 
 <script setup lang="ts">
 
-import { ref, computed, onMounted, onUnmounted } from 'vue'
+import { ref, onMounted, onUnmounted } from 'vue'
 import PageHeader from '@/components/PageHeader.vue'
 import type { JournalCollectionSource, JournalCollectionUser, JournalUserSource, JournalUserEntry, JournalEntrySource } from '@/journals/JournalTypes'
 
