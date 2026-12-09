@@ -1,15 +1,8 @@
 <template>
   <div class="view-container">
-    <PageHeader
-      title="No Hit"
-      icon="pi-shield"
-    >
+    <PageHeader title="No Hit" icon="pi-shield">
       <template #actions>
-        <button
-          v-if="isMobile && showDetail"
-          class="back-btn"
-          @click="showDetail = false"
-        >
+        <button v-if="isMobile && showDetail" class="back-btn" @click="showDetail = false">
           <i class="pi pi-arrow-up" />
         </button>
       </template>
@@ -170,7 +163,7 @@
           <!-- Empty state (desktop only — mobile hides this panel) -->
           <div v-else-if="!isMobile" class="empty-detail">
             <i class="pi pi-arrow-left" />
-            <p>Select a run to view details</p>
+            <p>Select a run to view its details.</p>
           </div>
         </section>
       </Transition>

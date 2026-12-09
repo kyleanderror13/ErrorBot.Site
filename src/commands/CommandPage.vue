@@ -25,6 +25,12 @@
           </div>
         </template>
 
+        <Column field="" header="" style="width: 24px">
+          <template #body="{ data }">
+            <i class="pi pi-code" style="font-size: 18px;" />
+          </template>
+        </Column>        
+
         <Column field="name" header="Name" class="col-title" style="width: 200px">
           <template #body="{ data }">
             <span class="command-title">!{{ data.name }}</span>

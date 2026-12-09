@@ -39,7 +39,7 @@
           >
             <span class="period-name" v-tooltip.bottom="period.name">{{ period.name }}</span>
 
-            <div v-if="isMobile" class="tap-hint">
+            <div v-if="isMobile" class="period-back-chevron">
               <i class="pi pi-chevron-right" />
             </div>
           </div>
@@ -212,17 +212,6 @@ function rankClass(rank: number): string {
   return ''
 }
 
-// Computed to get points/watchTime for the selected period:
-/*
-function getPeriodData(user: LoyaltyUser): LoyaltyPeriod {
-  if (selectedPeriodId.value == 'total') {
-    return user.totalPeriod;
-  }
-  else {
-    return user.currentPeriod;
-  }
-}
-*/
 const sortedUsers = computed(() =>
   [...periodUsers.value]
     .filter((u) => u.points > 0)
@@ -477,7 +466,7 @@ const sortedUsers = computed(() =>
   transition: none;
 }
 
-.tap-hint {
+.period-back-chevron {
   position: absolute;
   right: 14px;
   top: 50%;
