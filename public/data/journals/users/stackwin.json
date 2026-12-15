@@ -52,6 +52,10 @@
           "count": 1
         },
         {
+          "name": "Aluba",
+          "count": 1
+        },
+        {
           "name": "Uumuu",
           "count": 1
         },
@@ -73,6 +77,10 @@
         },
         {
           "name": "Flukemarm",
+          "count": 1
+        },
+        {
+          "name": "Crystal Guardian",
           "count": 1
         },
         {
@@ -142,6 +150,10 @@
           "count": 1
         },
         {
+          "name": "Fluke Hermit",
+          "count": 1
+        },
+        {
           "name": "Myla",
           "count": 1
         },
@@ -163,6 +175,10 @@
           "count": 1
         },
         {
+          "name": "Fragile Greed",
+          "count": 1
+        },
+        {
           "name": "Unbreakable Greed",
           "count": 1
         },
@@ -176,6 +192,10 @@
         },
         {
           "name": "Lifeblood Core",
+          "count": 1
+        },
+        {
+          "name": "Spore Shroom",
           "count": 1
         },
         {
@@ -270,6 +290,10 @@
           "count": 1
         },
         {
+          "name": "Greyroot",
+          "count": 1
+        },
+        {
           "name": "Mister Mushroom",
           "count": 1
         },
@@ -321,6 +345,10 @@
         },
         {
           "name": "Needle Phial",
+          "count": 1
+        },
+        {
+          "name": "Druid's Eyes",
           "count": 1
         },
         {
@@ -386,6 +414,11 @@
         {
           "name": "The Driver",
           "description": "Drive",
+          "count": 1
+        },
+        {
+          "name": "Willy Beachum",
+          "description": "Fracture",
           "count": 1
         },
         {
