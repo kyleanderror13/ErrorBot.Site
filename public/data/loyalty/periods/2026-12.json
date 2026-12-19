@@ -3,25 +3,25 @@
   "users": [
     {
       "userName": "adeeduhs",
-      "rank": 14,
+      "rank": 12,
       "tie": true,
       "firsts": 0,
       "seconds": 0,
-      "checkIns": 3,
-      "points": 3
+      "checkIns": 4,
+      "points": 4
     },
     {
       "userName": "BeeThePlantNerd",
-      "rank": 19,
+      "rank": 18,
       "tie": true,
       "firsts": 0,
       "seconds": 0,
-      "checkIns": 1,
-      "points": 1
+      "checkIns": 2,
+      "points": 2
     },
     {
       "userName": "clairetown",
-      "rank": 10,
+      "rank": 12,
       "tie": true,
       "firsts": 0,
       "seconds": 0,
@@ -30,7 +30,7 @@
     },
     {
       "userName": "clock_from_itft",
-      "rank": 19,
+      "rank": 20,
       "tie": true,
       "firsts": 0,
       "seconds": 0,
@@ -39,7 +39,7 @@
     },
     {
       "userName": "DarthChurros",
-      "rank": 7,
+      "rank": 9,
       "tie": true,
       "firsts": 0,
       "seconds": 0,
@@ -48,7 +48,7 @@
     },
     {
       "userName": "FierceAxolotl",
-      "rank": 5,
+      "rank": 6,
       "tie": false,
       "firsts": 1,
       "seconds": 0,
@@ -57,34 +57,34 @@
     },
     {
       "userName": "gayp0tatoman",
-      "rank": 3,
+      "rank": 1,
       "tie": true,
       "firsts": 1,
-      "seconds": 0,
+      "seconds": 1,
       "checkIns": 3,
-      "points": 8
+      "points": 11
     },
     {
       "userName": "getyourgloveson",
-      "rank": 10,
+      "rank": 9,
       "tie": true,
       "firsts": 0,
       "seconds": 0,
-      "checkIns": 4,
-      "points": 4
+      "checkIns": 5,
+      "points": 5
     },
     {
       "userName": "grimy_sacks",
-      "rank": 14,
+      "rank": 12,
       "tie": true,
       "firsts": 0,
       "seconds": 1,
-      "checkIns": 0,
-      "points": 3
+      "checkIns": 1,
+      "points": 4
     },
     {
       "userName": "heeftown",
-      "rank": 10,
+      "rank": 12,
       "tie": true,
       "firsts": 0,
       "seconds": 0,
@@ -93,17 +93,17 @@
     },
     {
       "userName": "Kaeon",
-      "rank": 3,
-      "tie": true,
+      "rank": 5,
+      "tie": false,
       "firsts": 1,
       "seconds": 1,
-      "checkIns": 0,
-      "points": 8
+      "checkIns": 1,
+      "points": 9
     },
     {
       "userName": "LifeNeedsWineToLive",
-      "rank": 1,
-      "tie": false,
+      "rank": 3,
+      "tie": true,
       "firsts": 1,
       "seconds": 1,
       "checkIns": 2,
@@ -111,7 +111,7 @@
     },
     {
       "userName": "mai_gatita",
-      "rank": 19,
+      "rank": 20,
       "tie": true,
       "firsts": 0,
       "seconds": 0,
@@ -120,7 +120,7 @@
     },
     {
       "userName": "mastapeet",
-      "rank": 19,
+      "rank": 20,
       "tie": true,
       "firsts": 0,
       "seconds": 0,
@@ -129,26 +129,26 @@
     },
     {
       "userName": "OnionDucky",
-      "rank": 14,
+      "rank": 12,
       "tie": true,
       "firsts": 0,
       "seconds": 1,
-      "checkIns": 0,
-      "points": 3
+      "checkIns": 1,
+      "points": 4
     },
     {
       "userName": "PhantomXBoom",
-      "rank": 10,
+      "rank": 9,
       "tie": true,
       "firsts": 0,
       "seconds": 0,
-      "checkIns": 4,
-      "points": 4
+      "checkIns": 5,
+      "points": 5
     },
     {
       "userName": "RadiantEm",
       "rank": 18,
-      "tie": false,
+      "tie": true,
       "firsts": 0,
       "seconds": 0,
       "checkIns": 2,
@@ -160,17 +160,17 @@
       "tie": true,
       "firsts": 0,
       "seconds": 0,
-      "checkIns": 5,
-      "points": 5
+      "checkIns": 6,
+      "points": 6
     },
     {
       "userName": "Shaka6331",
-      "rank": 2,
-      "tie": false,
+      "rank": 3,
+      "tie": true,
       "firsts": 1,
       "seconds": 0,
-      "checkIns": 4,
-      "points": 9
+      "checkIns": 5,
+      "points": 10
     },
     {
       "userName": "stackwin",
@@ -178,22 +178,22 @@
       "tie": true,
       "firsts": 0,
       "seconds": 0,
-      "checkIns": 5,
-      "points": 5
-    },
-    {
-      "userName": "The_Pillow_",
-      "rank": 6,
-      "tie": false,
-      "firsts": 0,
-      "seconds": 1,
-      "checkIns": 3,
+      "checkIns": 6,
       "points": 6
     },
     {
-      "userName": "TrustedJustus",
-      "rank": 14,
+      "userName": "The_Pillow_",
+      "rank": 1,
       "tie": true,
+      "firsts": 1,
+      "seconds": 1,
+      "checkIns": 3,
+      "points": 11
+    },
+    {
+      "userName": "TrustedJustus",
+      "rank": 17,
+      "tie": false,
       "firsts": 0,
       "seconds": 0,
       "checkIns": 3,
@@ -201,7 +201,7 @@
     },
     {
       "userName": "whymustwebehere_",
-      "rank": 19,
+      "rank": 20,
       "tie": true,
       "firsts": 0,
       "seconds": 0,

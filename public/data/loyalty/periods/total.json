@@ -34,8 +34,8 @@
       "tie": false,
       "firsts": 0,
       "seconds": 0,
-      "checkIns": 49,
-      "points": 49
+      "checkIns": 50,
+      "points": 50
     },
     {
       "userName": "Ageless_RPG",
@@ -111,12 +111,12 @@
     },
     {
       "userName": "BeeThePlantNerd",
-      "rank": 67,
+      "rank": 62,
       "tie": true,
       "firsts": 0,
       "seconds": 0,
-      "checkIns": 3,
-      "points": 3
+      "checkIns": 4,
+      "points": 4
     },
     {
       "userName": "Biostats",
@@ -210,8 +210,8 @@
     },
     {
       "userName": "Coldhockeyboy",
-      "rank": 32,
-      "tie": true,
+      "rank": 33,
+      "tie": false,
       "firsts": 1,
       "seconds": 0,
       "checkIns": 15,
@@ -318,7 +318,7 @@
     },
     {
       "userName": "FierceAxolotl",
-      "rank": 22,
+      "rank": 23,
       "tie": false,
       "firsts": 1,
       "seconds": 1,
@@ -327,7 +327,7 @@
     },
     {
       "userName": "firebro89",
-      "rank": 67,
+      "rank": 68,
       "tie": true,
       "firsts": 0,
       "seconds": 0,
@@ -336,7 +336,7 @@
     },
     {
       "userName": "folktimetravlr",
-      "rank": 67,
+      "rank": 68,
       "tie": true,
       "firsts": 0,
       "seconds": 0,
@@ -375,13 +375,13 @@
       "rank": 12,
       "tie": false,
       "firsts": 7,
-      "seconds": 4,
+      "seconds": 5,
       "checkIns": 11,
-      "points": 58
+      "points": 61
     },
     {
       "userName": "georgebonkers",
-      "rank": 67,
+      "rank": 68,
       "tie": true,
       "firsts": 0,
       "seconds": 0,
@@ -394,8 +394,8 @@
       "tie": false,
       "firsts": 35,
       "seconds": 37,
-      "checkIns": 153,
-      "points": 439
+      "checkIns": 154,
+      "points": 440
     },
     {
       "userName": "ghitaoo",
@@ -417,7 +417,7 @@
     },
     {
       "userName": "goofyknight275",
-      "rank": 67,
+      "rank": 68,
       "tie": true,
       "firsts": 0,
       "seconds": 0,
@@ -439,8 +439,8 @@
       "tie": false,
       "firsts": 1,
       "seconds": 2,
-      "checkIns": 29,
-      "points": 40
+      "checkIns": 30,
+      "points": 41
     },
     {
       "userName": "heeftown",
@@ -507,7 +507,7 @@
     },
     {
       "userName": "itz_barna",
-      "rank": 67,
+      "rank": 68,
       "tie": true,
       "firsts": 0,
       "seconds": 0,
@@ -547,8 +547,8 @@
       "tie": false,
       "firsts": 39,
       "seconds": 49,
-      "checkIns": 140,
-      "points": 482
+      "checkIns": 141,
+      "points": 483
     },
     {
       "userName": "karathegamer08",
@@ -588,7 +588,7 @@
     },
     {
       "userName": "lesup2",
-      "rank": 67,
+      "rank": 68,
       "tie": true,
       "firsts": 0,
       "seconds": 0,
@@ -687,8 +687,8 @@
     },
     {
       "userName": "mipsdachonkycat",
-      "rank": 23,
-      "tie": false,
+      "rank": 24,
+      "tie": true,
       "firsts": 0,
       "seconds": 2,
       "checkIns": 21,
@@ -732,8 +732,8 @@
     },
     {
       "userName": "Navi_33623",
-      "rank": 24,
-      "tie": true,
+      "rank": 26,
+      "tie": false,
       "firsts": 2,
       "seconds": 1,
       "checkIns": 13,
@@ -769,11 +769,11 @@
     {
       "userName": "OnionDucky",
       "rank": 36,
-      "tie": true,
+      "tie": false,
       "firsts": 0,
       "seconds": 1,
-      "checkIns": 12,
-      "points": 15
+      "checkIns": 13,
+      "points": 16
     },
     {
       "userName": "PhantomXBoom",
@@ -781,8 +781,8 @@
       "tie": false,
       "firsts": 0,
       "seconds": 2,
-      "checkIns": 25,
-      "points": 31
+      "checkIns": 26,
+      "points": 32
     },
     {
       "userName": "PostVita",
@@ -822,7 +822,7 @@
     },
     {
       "userName": "rtist21",
-      "rank": 67,
+      "rank": 68,
       "tie": true,
       "firsts": 0,
       "seconds": 0,
@@ -853,17 +853,17 @@
       "tie": true,
       "firsts": 0,
       "seconds": 0,
-      "checkIns": 26,
-      "points": 26
+      "checkIns": 27,
+      "points": 27
     },
     {
       "userName": "Shaka6331",
       "rank": 32,
-      "tie": true,
+      "tie": false,
       "firsts": 1,
       "seconds": 0,
-      "checkIns": 15,
-      "points": 20
+      "checkIns": 16,
+      "points": 21
     },
     {
       "userName": "shreshthanigans",
@@ -921,8 +921,8 @@
     },
     {
       "userName": "snowy1876",
-      "rank": 36,
-      "tie": true,
+      "rank": 37,
+      "tie": false,
       "firsts": 2,
       "seconds": 1,
       "checkIns": 2,
@@ -943,8 +943,8 @@
       "tie": false,
       "firsts": 0,
       "seconds": 1,
-      "checkIns": 20,
-      "points": 23
+      "checkIns": 21,
+      "points": 24
     },
     {
       "userName": "Stargazer619",
@@ -993,7 +993,7 @@
     },
     {
       "userName": "thatrandomclonetrooper",
-      "rank": 67,
+      "rank": 68,
       "tie": true,
       "firsts": 0,
       "seconds": 0,
@@ -1002,12 +1002,12 @@
     },
     {
       "userName": "The_Pillow_",
-      "rank": 24,
-      "tie": true,
-      "firsts": 0,
+      "rank": 22,
+      "tie": false,
+      "firsts": 1,
       "seconds": 2,
       "checkIns": 20,
-      "points": 26
+      "points": 31
     },
     {
       "userName": "TheSilksong1sreal",

@@ -48,6 +48,10 @@
           "count": 1
         },
         {
+          "name": "Squit",
+          "count": 1
+        },
+        {
           "name": "Obble",
           "count": 1
         },
@@ -116,6 +120,10 @@
     {
       "source": "hollow-knight-abilities",
       "entries": [
+        {
+          "name": "Shade Cloak",
+          "count": 1
+        },
         {
           "name": "Isma's Tear",
           "count": 1
@@ -232,7 +240,15 @@
           "count": 1
         },
         {
+          "name": "Crawfather",
+          "count": 1
+        },
+        {
           "name": "Bloatroach",
+          "count": 1
+        },
+        {
+          "name": "Pondcatcher",
           "count": 1
         },
         {
@@ -285,6 +301,10 @@
     {
       "source": "hollow-knight-silksong-characters",
       "entries": [
+        {
+          "name": "Grishkin",
+          "count": 1
+        },
         {
           "name": "Mottled Skarr",
           "count": 1
