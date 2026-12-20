@@ -1,0 +1,22 @@
+{
+  "sources": [
+    {
+      "source": "hollow-knight-journal",
+      "entries": [
+        {
+          "name": "Flukefey",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source": "hollow-knight-charms",
+      "entries": [
+        {
+          "name": "Heavy Blow",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

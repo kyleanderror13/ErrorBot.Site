@@ -8,6 +8,10 @@
           "count": 1
         },
         {
+          "name": "Baldur",
+          "count": 1
+        },
+        {
           "name": "Moss Charger",
           "count": 1
         },
@@ -78,6 +82,10 @@
           "count": 1
         },
         {
+          "name": "Grey Mourner",
+          "count": 1
+        },
+        {
           "name": "Snail Shaman",
           "count": 1
         },
@@ -116,6 +124,10 @@
       "source": "hollow-knight-silksong-journal",
       "entries": [
         {
+          "name": "Massive Mossgrub",
+          "count": 1
+        },
+        {
           "name": "Skull Brute",
           "count": 1
         },
@@ -148,6 +160,10 @@
           "count": 1
         },
         {
+          "name": "Silk Snipper",
+          "count": 1
+        },
+        {
           "name": "Squatcraw",
           "count": 1
         },
@@ -161,6 +177,10 @@
         },
         {
           "name": "Muckroach",
+          "count": 1
+        },
+        {
+          "name": "Wraith",
           "count": 1
         },
         {
@@ -196,6 +216,10 @@
           "count": 1
         },
         {
+          "name": "Nyleth",
+          "count": 1
+        },
+        {
           "name": "Shardillard",
           "count": 1
         },
@@ -204,7 +228,15 @@
           "count": 1
         },
         {
+          "name": "Pokenabbin",
+          "count": 1
+        },
+        {
           "name": "Crustcrawler",
+          "count": 1
+        },
+        {
+          "name": "Steelspine Kai",
           "count": 1
         },
         {
@@ -260,11 +292,23 @@
           "count": 1
         },
         {
+          "name": "Void Tendrils",
+          "count": 1
+        },
+        {
+          "name": "Imoba",
+          "count": 1
+        },
+        {
           "name": "Skrill",
           "count": 1
         },
         {
           "name": "Huge Flea",
+          "count": 1
+        },
+        {
+          "name": "Garmond & Zaza",
           "count": 1
         }
       ]
@@ -277,7 +321,15 @@
           "count": 1
         },
         {
+          "name": "Cling Grip",
+          "count": 1
+        },
+        {
           "name": "Sylphsong",
+          "count": 1
+        },
+        {
+          "name": "Drifter's Cloak",
           "count": 1
         }
       ]
@@ -355,7 +407,7 @@
         },
         {
           "name": "Tall Pilgrim",
-          "count": 1
+          "count": 2
         },
         {
           "name": "Worried Pilgrim",
@@ -405,6 +457,10 @@
         },
         {
           "name": "Quick Sling",
+          "count": 1
+        },
+        {
+          "name": "Egg of Flealia",
           "count": 1
         },
         {
