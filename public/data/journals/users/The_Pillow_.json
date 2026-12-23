@@ -4,7 +4,21 @@
       "source": "hollow-knight-silksong-journal",
       "entries": [
         {
+          "name": "Bell Beast",
+          "count": 1
+        },
+        {
           "name": "Conchfly",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source": "ryan-gosling-characters",
+      "entries": [
+        {
+          "name": "Jerry Wooters",
+          "description": "Gangster Squad",
           "count": 1
         }
       ]

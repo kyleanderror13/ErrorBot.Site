@@ -4,6 +4,10 @@
       "source": "hollow-knight-journal",
       "entries": [
         {
+          "name": "Leaping Husk",
+          "count": 1
+        },
+        {
           "name": "Maggot",
           "count": 1
         },
@@ -44,11 +48,23 @@
           "count": 1
         },
         {
+          "name": "Shadow Creeper",
+          "count": 1
+        },
+        {
           "name": "Zote",
           "count": 1
         },
         {
+          "name": "Marmu",
+          "count": 1
+        },
+        {
           "name": "Markoth",
+          "count": 1
+        },
+        {
+          "name": "Pure Vessel",
           "count": 1
         }
       ]
@@ -58,6 +74,10 @@
       "entries": [
         {
           "name": "Vengeful Spirit",
+          "count": 1
+        },
+        {
+          "name": "Abyss Shriek",
           "count": 1
         },
         {
@@ -79,6 +99,10 @@
         },
         {
           "name": "Nailmaster Mato",
+          "count": 1
+        },
+        {
+          "name": "Quirrel",
           "count": 1
         },
         {
@@ -115,6 +139,10 @@
           "count": 1
         },
         {
+          "name": "Dreamshield",
+          "count": 1
+        },
+        {
           "name": "Void Heart",
           "count": 2
         }
@@ -133,6 +161,10 @@
         },
         {
           "name": "Skull Tyrant",
+          "count": 1
+        },
+        {
+          "name": "Pilgrim Bellbearer",
           "count": 1
         },
         {
@@ -193,6 +225,10 @@
         },
         {
           "name": "Stilkin",
+          "count": 1
+        },
+        {
+          "name": "Barnak",
           "count": 1
         },
         {
@@ -280,6 +316,10 @@
           "count": 1
         },
         {
+          "name": "Wardenfly",
+          "count": 1
+        },
+        {
           "name": "Servitor Boran",
           "count": 1
         },
@@ -308,6 +348,10 @@
           "count": 1
         },
         {
+          "name": "Shakra",
+          "count": 1
+        },
+        {
           "name": "Garmond & Zaza",
           "count": 1
         }
@@ -325,11 +369,23 @@
           "count": 1
         },
         {
+          "name": "Needolin",
+          "count": 1
+        },
+        {
           "name": "Sylphsong",
           "count": 1
         },
         {
+          "name": "Vaultkeeper's Melody",
+          "count": 1
+        },
+        {
           "name": "Drifter's Cloak",
+          "count": 1
+        },
+        {
+          "name": "Faydown Cloak",
           "count": 1
         }
       ]
@@ -338,11 +394,23 @@
       "source": "hollow-knight-silksong-characters",
       "entries": [
         {
+          "name": "Forge Daughter",
+          "count": 1
+        },
+        {
+          "name": "Skynx",
+          "count": 1
+        },
+        {
           "name": "Twelfth Architect",
           "count": 1
         },
         {
           "name": "Gilly",
+          "count": 1
+        },
+        {
+          "name": "Caretaker",
           "count": 1
         },
         {
@@ -479,6 +547,11 @@
         {
           "name": "Colt Seavers",
           "description": "The Fall Guy",
+          "count": 1
+        },
+        {
+          "name": "Henry Letham",
+          "description": "Stay",
           "count": 1
         }
       ]

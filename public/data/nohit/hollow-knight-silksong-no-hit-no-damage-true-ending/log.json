@@ -4,7 +4,7 @@
       "attempt": 1,
       "date": "2026-12-06T05:58:01.5259702+08:00",
       "hits": 97,
-      "progress": 0.04918033,
+      "progress": 0.049,
       "pb": true,
       "distance": true,
       "distanceSectionIndex": 0,
@@ -15,7 +15,7 @@
       "attempt": 2,
       "date": "2026-12-08T09:00:34.1729222+08:00",
       "hits": 63,
-      "progress": 0.04918033,
+      "progress": 0.049,
       "pb": true,
       "distance": false,
       "distanceSectionIndex": 0,
@@ -27,12 +27,25 @@
       "attempt": 3,
       "date": "2026-12-20T17:46:37.7300457+08:00",
       "hits": 62,
-      "progress": 0.04918033,
+      "progress": 0.049,
       "pb": true,
       "distance": false,
       "distanceSectionIndex": 0,
       "distanceSectionName": "hollow-knight-silksong",
       "distanceSplitName": "Swift Step"
+    },
+    {
+      "attempt": 4,
+      "date": "2026-12-23T07:21:28.2457438+08:00",
+      "hits": 2,
+      "progress": 0.048,
+      "resetSplitName": "Swift Step",
+      "pb": false,
+      "distance": false,
+      "distanceSectionIndex": 0,
+      "distanceSectionName": "hollow-knight-silksong",
+      "distanceSplitName": "Swift Step",
+      "clipLink": "https://www.twitch.tv/kyleanderror13/clip/GiantQuaintDinosaurKappaWealth-Vc9QY03UtBxOj3Qn"
     }
   ]
 }

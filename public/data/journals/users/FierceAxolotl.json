@@ -1,0 +1,22 @@
+{
+  "sources": [
+    {
+      "source": "hollow-knight-journal",
+      "entries": [
+        {
+          "name": "Grey Prince Zote",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source": "hollow-knight-silksong-journal",
+      "entries": [
+        {
+          "name": "Winged Lifeseed",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}
