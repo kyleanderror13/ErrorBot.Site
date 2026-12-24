@@ -88,6 +88,10 @@
       "source": "hollow-knight-silksong-tools",
       "entries": [
         {
+          "name": "Flea Brew",
+          "count": 1
+        },
+        {
           "name": "Sawtooth Circlet",
           "count": 1
         }

@@ -272,6 +272,10 @@
           "count": 1
         },
         {
+          "name": "Reed",
+          "count": 1
+        },
+        {
           "name": "Cogwork Hauler",
           "count": 1
         },
@@ -428,6 +432,11 @@
         {
           "name": "Matt Kalinsky",
           "description": "Ready or Not",
+          "count": 1
+        },
+        {
+          "name": "Neil Armstrong",
+          "description": "First Man",
           "count": 1
         },
         {

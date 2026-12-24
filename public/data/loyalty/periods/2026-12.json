@@ -49,11 +49,11 @@
     {
       "userName": "DarthChurros",
       "rank": 10,
-      "tie": true,
+      "tie": false,
       "firsts": 0,
       "seconds": 0,
-      "checkIns": 7,
-      "points": 7
+      "checkIns": 8,
+      "points": 8
     },
     {
       "userName": "FierceAxolotl",
@@ -61,8 +61,8 @@
       "tie": true,
       "firsts": 2,
       "seconds": 0,
-      "checkIns": 2,
-      "points": 12
+      "checkIns": 3,
+      "points": 13
     },
     {
       "userName": "Gary_Asher",
@@ -76,15 +76,15 @@
     {
       "userName": "gayp0tatoman",
       "rank": 1,
-      "tie": false,
+      "tie": true,
       "firsts": 1,
-      "seconds": 2,
+      "seconds": 3,
       "checkIns": 4,
-      "points": 15
+      "points": 18
     },
     {
       "userName": "getyourgloveson",
-      "rank": 10,
+      "rank": 11,
       "tie": true,
       "firsts": 0,
       "seconds": 0,
@@ -102,12 +102,12 @@
     },
     {
       "userName": "heeftown",
-      "rank": 13,
-      "tie": false,
+      "rank": 11,
+      "tie": true,
       "firsts": 0,
       "seconds": 0,
-      "checkIns": 6,
-      "points": 6
+      "checkIns": 7,
+      "points": 7
     },
     {
       "userName": "JCD101315",
@@ -121,7 +121,7 @@
     {
       "userName": "Kaeon",
       "rank": 7,
-      "tie": false,
+      "tie": true,
       "firsts": 1,
       "seconds": 1,
       "checkIns": 1,
@@ -174,7 +174,7 @@
     },
     {
       "userName": "PhantomXBoom",
-      "rank": 10,
+      "rank": 11,
       "tie": true,
       "firsts": 0,
       "seconds": 0,
@@ -192,12 +192,12 @@
     },
     {
       "userName": "ScarlettLizard",
-      "rank": 8,
+      "rank": 7,
       "tie": true,
       "firsts": 0,
       "seconds": 0,
-      "checkIns": 8,
-      "points": 8
+      "checkIns": 9,
+      "points": 9
     },
     {
       "userName": "Shaka6331",
@@ -205,26 +205,26 @@
       "tie": true,
       "firsts": 1,
       "seconds": 0,
-      "checkIns": 7,
-      "points": 12
+      "checkIns": 8,
+      "points": 13
     },
     {
       "userName": "stackwin",
-      "rank": 8,
+      "rank": 7,
       "tie": true,
       "firsts": 0,
       "seconds": 0,
-      "checkIns": 8,
-      "points": 8
+      "checkIns": 9,
+      "points": 9
     },
     {
       "userName": "The_Pillow_",
-      "rank": 2,
-      "tie": false,
-      "firsts": 1,
+      "rank": 1,
+      "tie": true,
+      "firsts": 2,
       "seconds": 1,
       "checkIns": 5,
-      "points": 13
+      "points": 18
     },
     {
       "userName": "TrustedJustus",

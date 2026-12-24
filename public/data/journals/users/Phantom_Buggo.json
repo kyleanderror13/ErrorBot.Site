@@ -1,0 +1,30 @@
+{
+  "sources": [
+    {
+      "source": "hollow-knight-charms",
+      "entries": [
+        {
+          "name": "Kingsoul",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source": "hollow-knight-silksong-journal",
+      "entries": [
+        {
+          "name": "Fluttermite",
+          "count": 1
+        },
+        {
+          "name": "Surgeon",
+          "count": 1
+        },
+        {
+          "name": "Driftlin",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

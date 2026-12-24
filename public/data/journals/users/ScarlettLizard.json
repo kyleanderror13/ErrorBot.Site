@@ -1,6 +1,15 @@
 {
   "sources": [
     {
+      "source": "hollow-knight-journal",
+      "entries": [
+        {
+          "name": "Nightmare King",
+          "count": 1
+        }
+      ]
+    },
+    {
       "source": "hollow-knight-charms",
       "entries": [
         {
